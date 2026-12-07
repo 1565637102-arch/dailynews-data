@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-06T03:36:33.525638+00:00",
+  "updated_at": "2026-12-07T03:53:04.248378+00:00",
   "articles": [
+    {
+      "source": "BBC中文",
+      "title_original": "黃仁勳遭參議院嚴厲質詢　美國科技巨頭的考驗或才剛開始",
+      "title_zh": "黃仁勳遭參議院嚴厲質詢　美國科技巨頭的考驗或才剛開始",
+      "summary": "從靠攏特朗普到面對民主黨即將掌控國會的政治新局，美國科技巨頭正重新審視自身策略，準備應對可能接踵而來的國會質詢與調查。",
+      "url": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
+      "category": "其他",
+      "published_at": "2026-12-07T00:24:29+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "馬航MH370搜索重啟，家屬表示「仍抱希望」",
+      "title_zh": "馬航MH370搜索重啟，家屬表示「仍抱希望」",
+      "summary": "馬來西亞航空客機於2014年失蹤，機上239人失聯。馬來西亞交通部證實，今次搜尋行動在南印度洋指定海域進行，預計總搜尋時間合共60天。",
+      "url": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
+      "category": "其他",
+      "published_at": "2026-12-07T03:16:17+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "華裔廚師在紐約地鐵遭毆打後身亡  數千民眾遊行悼念",
+      "title_zh": "華裔廚師在紐約地鐵遭毆打後身亡  數千民眾遊行悼念",
+      "summary": "紐約數千人5日走上街頭，悼念遇襲身亡的華裔廚師梁傑財（Liang Jiecai；音譯），並要求當局為其伸張正義、遏制暴力行為。",
+      "url": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c9ca/live/193aff10-f13a-11f1-a094-5fdc692f3e33.jpg",
+      "category": "其他",
+      "published_at": "2026-12-06T07:07:27+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "伊朗宣布女性可騎摩托車，但須戴頭巾",
+      "title_zh": "伊朗宣布女性可騎摩托車，但須戴頭巾",
+      "summary": "伊朗允許女性申請摩托車駕照——但需滿足警方規定的條件，包含披上頭巾才能上路。",
+      "url": "https://www.bbc.com/zhongwen/articles/cwp9dv2p132jo/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg",
+      "category": "其他",
+      "published_at": "2026-12-07T03:44:40+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "「星球大戰」：太空競賽若演變成軍備競賽，對人類意味著什麼？",
+      "title_zh": "「星球大戰」：太空競賽若演變成軍備競賽，對人類意味著什麼？",
+      "summary": "美國、中國、俄羅斯和印度都曾從地面發射導彈，摧毀本國老化或已停用的衛星，完成破壞性動能反衛星試驗。另外九個國家也正在研發類似的「反太空」系統，包括伊朗、朝鮮及韓國。如今，美國聲稱美中兩國均已在太空部署武器，能夠直接從太空發射反衛星導彈。",
+      "url": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bff0/live/3e047350-efee-11f1-99b6-a35a62fa4264.png",
+      "category": "其他",
+      "published_at": "2026-12-07T01:43:48+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
+      "title_zh": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
+      "summary": "這兩家公司表示，他們發現了安全系統中的漏洞，並已將此情況揭露給美國國家安全局。",
+      "url": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+      "category": "其他",
+      "published_at": "2026-12-06T04:35:43+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人",
+      "title_zh": "巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人",
+      "summary": "位於巴基斯坦俾路支省（Balochistan）的礦區遭到攻擊，死者包含外國人，另有數十人被劫持為人質。",
+      "url": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "category": "其他",
+      "published_at": "2026-12-06T04:21:30+00:00"
+    },
     {
       "source": "BBC中文",
       "title_original": "調查：越來越多非洲年輕人欲赴中國留學就業",
@@ -43,76 +113,6 @@
     },
     {
       "source": "BBC中文",
-      "title_original": "中國提新規 擬限制人類與機器人建立情感關係",
-      "title_zh": "中國提新規 擬限制人類與機器人建立情感關係",
-      "summary": "擬議中的新規旨在防止人們愛上機器人，並限制「過度情感陪伴」。",
-      "url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
-      "category": "其他",
-      "published_at": "2026-12-04T03:19:01+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "黃仁勳在聽證會承認「晶片被走私到中國」",
-      "title_zh": "黃仁勳在聽證會承認「晶片被走私到中國」",
-      "summary": "黃仁勳歷經了三小時激烈的答問。美國總統特朗普在聽證會期間受訪稱仍然支持黃仁勳，但未來幾天「很容易改變主意」。",
-      "url": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-      "category": "其他",
-      "published_at": "2026-12-04T02:35:44+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
-      "title_zh": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
-      "summary": "美國監管機構批准SpaceX推進部署多達100萬顆衛星的計劃，引發專家批評。",
-      "url": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10c1/live/aae019f0-ee6f-11f1-a094-5fdc692f3e33.png",
-      "category": "其他",
-      "published_at": "2026-12-04T01:44:23+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
-      "title_zh": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
-      "summary": "聯合國氣象及氣候機構表示，今年的厄爾尼諾現象是1950年有紀錄以來最強的一次。",
-      "url": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2c1/live/f7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg",
-      "category": "其他",
-      "published_at": "2026-12-04T09:57:17+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
-      "title_zh": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
-      "summary": "該男子表示，他鎖定這名女子，是為了讓自己被判處死刑。",
-      "url": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e666/live/47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg",
-      "category": "其他",
-      "published_at": "2026-12-03T04:41:13+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
-      "title_zh": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
-      "summary": "中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。",
-      "url": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg",
-      "category": "其他",
-      "published_at": "2026-12-03T09:17:24+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "中餐獲聯合國教科文組織非物質文化遺產地位",
-      "title_zh": "中餐獲聯合國教科文組織非物質文化遺產地位",
-      "summary": "蘭州牛肉麵、腐乳和饅頭的製作技藝均是中國此次申報內容的一部分。",
-      "url": "https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg",
-      "category": "其他",
-      "published_at": "2026-12-03T04:06:42+00:00"
-    },
-    {
-      "source": "BBC中文",
       "title_original": "黃仁勳在美國聽證會上說了什麼？",
       "title_zh": "黃仁勳在美國聽證會上說了什麼？",
       "summary": "輝達（英偉達）執行長黃仁勳因與涉嫌為中國間諜的黃樂交往一事後，首次出席美國參議院公開聽證會。他向國會表示，自己不認為黃樂是間諜，也「從未向她提供任何敏感或機密資訊」。",
@@ -122,14 +122,14 @@
       "published_at": "2026-12-04T11:27:05+00:00"
     },
     {
-      "source": "BBC中文",
-      "title_original": "美國國防部稱中國測試新型太空武器，可擊中衛星",
-      "title_zh": "美國國防部稱中國測試新型太空武器，可擊中衛星",
-      "summary": "路透社稍早引述匿名消息人士報導稱，中國測試的是一種動能武器系統（kinetic weapon system），可利用飛彈或其他投射物擊中衛星。",
-      "url": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
+      "source": "自由亚洲",
+      "title_original": "新疆作家之子称父获刑七年半 赴挪威求庇护",
+      "title_zh": "新疆作家之子称父获刑七年半 赴挪威求庇护",
+      "summary": "新疆哈萨克族作家杰恩斯·热斯汉的儿子那尔泰约近期接到中国境内亲属转来的消息。一名律师口头告知亲属，杰恩斯被判刑七年六个月。家属至今没收到判决书，也不知道哪家法院在何时宣判、判的是什么罪。本台今年5月报道，杰恩斯自去年12月28日起多次被警方带走问话。今年3月19日，那尔泰最后一次与父亲通话。4月，他的妹妹前往新疆哈密市巴里坤哈萨克自治县，先后到公安局和检察院打听父亲的下落，两处都没有给她答复。相關報道：新疆哈萨克作家被指“极端思想”遭羁押近期流亡挪威的那尔泰12月5日接受自由亚洲电台专访时说，亲属最初转告他的数字是六年十个月，他后来才知道那是剩余刑期。“律师告诉我在中国亲人就说（父亲）被判了七",
+      "url": "https://rfa.org/mandarin/shehui/shaoshuminzu/2026/12/06/china-xinjiang-kazakh-muslim-political-asylum/",
+      "image_url": "https://www.rfa.org/resizer/v2/VO4PCRXKABCIHLH7QKE3KMNJDY.jpeg?auth=c5663cffcd197799a5d1c30db9e3cb029aa987f37ec67386a547e5daeb2d09b6&smart=true&width=1500",
       "category": "其他",
-      "published_at": "2026-12-03T12:28:41+00:00"
+      "published_at": "2026-12-06T05:50:25+00:00"
     },
     {
       "source": "自由亚洲",
@@ -162,24 +162,64 @@
       "published_at": "2026-12-04T08:58:21+00:00"
     },
     {
-      "source": "自由亚洲",
-      "title_original": "日本女大学生遭推落轨　中国留学生：理解日人愤怒，应严惩凶手",
-      "title_zh": "日本女大学生遭推落轨　中国留学生：理解日人愤怒，应严惩凶手",
-      "summary": "一名在日本语言学校念书的中国学生张雨轩，11月30日于东京JR马喰町月台上，涉嫌将19岁的簗濑遥（Haruka Yanase）推落铁轨，使她遭迎面而来的列车撞击致死。本案引爆日本民间激烈反华言论，也有政客及民众前往中国大使馆抗议。多位受访的中国留学生则表示，能理解日本人的愤怒，希望严惩凶手。根据日媒报导，目前警方以涉嫌杀人罪，将犯下疑似随机杀人案凶嫌张雨轩移送东京地方检察厅。嫌犯张雨轩向警方供称”自己在车站等着，放过了几班列车”，还表示原本是打算在前一站新日本桥站推人，但因来不及下车而作罢。另外，张嫌也坦承刻意挑选无月台门的车站犯案，并锁定身材娇小女性下手，杀人动机是为了让在中国的母亲来日本探",
-      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/03/chinese-killing-japan/",
-      "image_url": "https://www.rfa.org/resizer/v2/73VO6TV45JGCJOT6QKXKV7XQCU.jpg?auth=8c8f00293ba13ca5467359fe65c870393df0247c85a549765ea93dfeb28a1a9c&smart=true&width=1500",
+      "source": "The Verge",
+      "title_original": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "title_zh": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "summary": "\n\n\n\t\n\t\t\n\nThe New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-03T15:48:22+00:00"
+      "published_at": "2026-12-07T01:05:21+00:00"
     },
     {
-      "source": "自由亚洲",
-      "title_original": "黄仁勋国会听证之际 研究报告指中企在东南亚数据中心投资暴增",
-      "title_zh": "黄仁勋国会听证之际 研究报告指中企在东南亚数据中心投资暴增",
-      "summary": "英伟达（Nvidia ）执行长黄仁勋12月1日在美国国会接受闭门问询。议员追问，新加坡云端服务商Megaspeed是否把受管制的人工智能（AI）芯片转运至中国，以及英伟达如何核查客户和设备流向。同一天，美国研究机构荣鼎集团（Rhodium Group）发布报告指出，从2024年初到今年11月，中国企业在东南亚公布的数据中心投资金额，已超过此前八年总额的十倍。报告按项目公布时间统计，涵盖仍在规划和已投入运营的投资与合作项目。荣鼎集团指出，自2024年以来，Galaxy、Global Switch、Haoyang、RangeIDC和ZData等数据中心运营商在印尼、马来西亚、新加坡和泰国扩大布局，",
-      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/03/chinese-data-centers-surge-in-southeast-asia/",
-      "image_url": "https://www.rfa.org/resizer/v2/SHQIVAKSFRE2BIV5PTMWAKNW3I.jpg?auth=a19c11612425676a1cbf34577817e8570c2684961dd564a712256e2d3c0bb47b&smart=true&width=1500",
+      "source": "The Verge",
+      "title_original": "Apple could build an App Store for AI agents",
+      "title_zh": "Apple could build an App Store for AI agents",
+      "summary": "\n\n\n\t\n\t\t\n\nWe know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the ",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-03T13:45:45+00:00"
+      "published_at": "2026-12-06T19:11:59+00:00"
+    },
+    {
+      "source": "The Verge",
+      "title_original": "The uncredited father of the CD has died",
+      "title_zh": "The uncredited father of the CD has died",
+      "summary": "\n\n\n\t\n\tThere’s some real gems in there. | Photo: Terrence O’Brien / The Verge\t\n\nJames T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally ",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "category": "其他",
+      "published_at": "2026-12-06T18:25:27+00:00"
+    },
+    {
+      "source": "The Verge",
+      "title_original": "YouTube is demonetizing AI music",
+      "title_zh": "YouTube is demonetizing AI music",
+      "summary": "\n\n\n\t\n\t\t\n\nYouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imi",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "category": "其他",
+      "published_at": "2026-12-06T16:21:15+00:00"
+    },
+    {
+      "source": "The Verge",
+      "title_original": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "title_zh": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "summary": "\n\n\n\t\n\tLinux is a wide open playground. | Photo: Antonio G. Di Benedetto / The Verge\t\n\nFrom the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and ",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "category": "其他",
+      "published_at": "2026-12-06T14:00:00+00:00"
+    },
+    {
+      "source": "The Verge",
+      "title_original": "There are too many yearly app recaps",
+      "title_zh": "There are too many yearly app recaps",
+      "summary": "\n\n\n\t\n\t\t\n\nThis is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here.\nHow it started\nAlthough many people associate year-end app re",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "category": "其他",
+      "published_at": "2026-12-06T13:00:00+00:00"
     },
     {
       "source": "The Verge",
@@ -222,74 +262,54 @@
       "published_at": "2026-12-05T19:49:32+00:00"
     },
     {
-      "source": "The Verge",
-      "title_original": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "title_zh": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "summary": "\n\n\n\t\n\t\t\n\nCharl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic ",
-      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "Wired",
+      "title_original": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "title_zh": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "image_url": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
       "category": "其他",
-      "published_at": "2026-12-05T16:00:00+00:00"
+      "published_at": "2026-12-06T12:00:00+00:00"
     },
     {
-      "source": "The Verge",
-      "title_original": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "title_zh": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "summary": "\n\n\n\t\n\tWho doesn’t want to put Sony’s infamous boot sound on their Christmas tree? | Image: Cameron Faulkner / The Verge\t\n\nAs a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallm",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "Wired",
+      "title_original": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "title_zh": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "summary": "These portable heaters will heat a room quickly, quietly, and safely.",
+      "url": "https://www.wired.com/gallery/the-best-space-heaters/",
+      "image_url": "https://media.wired.com/photos/6b130f94b3df1e6e4a7f3d83/master/pass/The-Best-Space-Heaters-for-Portable-Warmth.jpg",
       "category": "其他",
-      "published_at": "2026-12-05T15:58:00+00:00"
+      "published_at": "2026-12-06T11:30:00+00:00"
     },
     {
-      "source": "The Verge",
-      "title_original": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "title_zh": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "summary": "\n\n\n\t\n\t\t\n\nWe have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.\n\nOliver spent years worki",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "Wired",
+      "title_original": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "title_zh": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+      "url": "https://www.wired.com/review/akai-mpc-sample/",
+      "image_url": "https://media.wired.com/photos/6b130e45cfff6bd3b7898cd6/master/pass/Review--Akai-Professional-MPC-Sample-Standalone-Sampler.jpg",
       "category": "其他",
-      "published_at": "2026-12-05T15:00:00+00:00"
+      "published_at": "2026-12-06T11:05:00+00:00"
     },
     {
-      "source": "The Verge",
-      "title_original": "Solitaire is having a moment",
-      "title_zh": "Solitaire is having a moment",
-      "summary": "\n\n\n\t\n\t\t\n\nAt the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few",
-      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "Wired",
+      "title_original": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+      "title_zh": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+      "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+      "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+      "image_url": "https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/master/pass/Mapping-ISM-cr.NASA-Lede.jpg",
       "category": "其他",
-      "published_at": "2026-12-05T13:00:00+00:00"
+      "published_at": "2026-12-06T10:30:00+00:00"
     },
     {
-      "source": "The Verge",
-      "title_original": "A great new app for saving almost anything",
-      "title_zh": "A great new app for saving almost anything",
-      "summary": "\n\n\n\t\n\t\t\n\nHi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.)\nThis week, I've been reading about Warren Buffett and Sarah Guo and A",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "Wired",
+      "title_original": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+      "title_zh": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+      "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+      "url": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+      "image_url": "https://media.wired.com/photos/6b13424f1b7b568cd5ab6141/master/pass/Climate-Desk-Science-Home-Depot-Thumbnail.jpg",
       "category": "其他",
-      "published_at": "2026-12-05T13:00:00+00:00"
-    },
-    {
-      "source": "The Verge",
-      "title_original": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "title_zh": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "summary": "\n\n\n\t\n\t\t\n\nChamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. \nOn January 6th, 2027, it's overha",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "category": "其他",
-      "published_at": "2026-12-04T23:32:35+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title_original": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "title_zh": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "summary": "The US National Security Agency on Wednesday issued a statement advising the immediate transition to post-quantum cryptography. The world has known for decades that once quantum computers reach a certain maturity threshold, they will be able to break RSA and Elliptic Curve cryptosystems, which form ",
-      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
-      "category": "其他",
-      "published_at": "2026-12-03T19:28:02+00:00"
+      "published_at": "2026-12-06T10:00:00+00:00"
     },
     {
       "source": "Wired",
@@ -442,54 +462,64 @@
       "published_at": "2026-12-04T10:00:00+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Disney Plus Discount Codes: 52% Off December 2026",
-      "title_zh": "Disney Plus Discount Codes: 52% Off December 2026",
-      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "url": "https://www.wired.com/story/disney-plus-discounts/",
-      "image_url": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
+      "source": "TechCrunch",
+      "title_original": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "title_zh": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-04T06:00:00+00:00"
+      "published_at": "2026-12-06T21:42:49+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Surfshark Promo Codes: 87% Off | December 2026",
-      "title_zh": "Surfshark Promo Codes: 87% Off | December 2026",
-      "summary": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
-      "url": "https://www.wired.com/story/surfshark-coupon/",
-      "image_url": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
+      "source": "TechCrunch",
+      "title_original": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title_zh": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "This was probably inevitable.",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-04T06:00:00+00:00"
+      "published_at": "2026-12-06T21:03:40+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Lenovo Coupon Codes: 15% Off in December 2026",
-      "title_zh": "Lenovo Coupon Codes: 15% Off in December 2026",
-      "summary": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
-      "url": "https://www.wired.com/story/lenovo-coupon-code/",
-      "image_url": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png",
+      "source": "TechCrunch",
+      "title_original": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "title_zh": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-04T06:00:00+00:00"
+      "published_at": "2026-12-06T20:29:22+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Hoka Coupon Codes: 30% Off in December 2026",
-      "title_zh": "Hoka Coupon Codes: 30% Off in December 2026",
-      "summary": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.",
-      "url": "https://www.wired.com/story/hoka-coupon-code/",
-      "image_url": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg",
+      "source": "TechCrunch",
+      "title_original": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "title_zh": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-04T06:00:00+00:00"
+      "published_at": "2026-12-06T17:05:00+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "30% Off Canon Promo Codes | December 2026",
-      "title_zh": "30% Off Canon Promo Codes | December 2026",
-      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
-      "url": "https://www.wired.com/story/canon-promo-code/",
-      "image_url": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
+      "source": "TechCrunch",
+      "title_original": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "title_zh": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-04T06:00:00+00:00"
+      "published_at": "2026-12-06T16:32:36+00:00"
+    },
+    {
+      "source": "TechCrunch",
+      "title_original": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "title_zh": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-06T16:00:00+00:00"
     },
     {
       "source": "TechCrunch",
@@ -632,344 +662,354 @@
       "published_at": "2026-12-04T14:29:53+00:00"
     },
     {
-      "source": "TechCrunch",
-      "title_original": "Data centers and startups face big changes with new permitting bill",
-      "title_zh": "Data centers and startups face big changes with new permitting bill",
-      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
-      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "source": "Bloomberg",
+      "title_original": "Wall Street’s New 23-Hour Trading Day Gets Underway in Asia",
+      "title_zh": "Wall Street’s New 23-Hour Trading Day Gets Underway in Asia",
+      "summary": "Wall Street’s new overnight trading session kicked off on Monday in Asia, giving the region’s investors their first opportunity to buy and sell American shares on major US exchanges during regular business hours.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-04T14:14:01+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "The biggest obstacle to runaway AI is paying for compute",
-      "title_zh": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-04T13:00:00+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "title_zh": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
-      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-04T08:50:43+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "T. Rowe Price raises $880M for late-stage startups",
-      "title_zh": "T. Rowe Price raises $880M for late-stage startups",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-04T00:38:56+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "title_zh": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-04T00:35:52+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "title_zh": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-04T00:14:12+00:00"
+      "published_at": "2026-12-06T23:00:00+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-      "title_zh": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-      "summary": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s changing as major US exchanges extend trading to nearly 24 hours a day.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+      "title_original": "Malaysia Resumes Search for Flight MH370 Missing Since 2014",
+      "title_zh": "Malaysia Resumes Search for Flight MH370 Missing Since 2014",
+      "summary": "Malaysia has resumed its search for Malaysia Airlines Flight MH370, more than 12 years after the aircraft vanished in one of aviation’s biggest mysteries.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-06T01:00:00+00:00"
+      "published_at": "2026-12-07T03:20:56+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-      "title_zh": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-      "summary": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede to US demands.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+      "title_original": "Stocks Fluctuate With Nvidia in Focus, Bonds Dip: Markets Wrap",
+      "title_zh": "Stocks Fluctuate With Nvidia in Focus, Bonds Dip: Markets Wrap",
+      "summary": "Stocks fluctuated as traders weighed the outlook for the artificial intelligence trade amid a deepening scandal at Nvidia Corp. Treasuries pared some of Friday’s gains, while Bitcoin steadied following its recent plunge.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-06T00:13:07+00:00"
+      "published_at": "2026-12-06T22:12:43+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
-      "title_zh": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
-      "summary": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+      "title_original": "Latest Oil Market News and Analysis for Dec. 7",
+      "title_zh": "Latest Oil Market News and Analysis for Dec. 7",
+      "summary": "Oil rose after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-06T00:00:00+00:00"
+      "published_at": "2026-12-06T23:03:02+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
-      "title_zh": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
-      "summary": "Giorgia Meloni announced a new €2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in 2027.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+      "title_original": "Wall Street Starts 23-hour trading, 5 Days a Week",
+      "title_zh": "Wall Street Starts 23-hour trading, 5 Days a Week",
+      "summary": "Wall Street’s new overnight session gives investors in Asia more avenues to buy and sell US stocks during their working day. The expansion brings the weight of established exchanges to an overnight US market served until now by alternative trading systems, where Asian investors have become increasin",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-starts-23-hour-trading-5-days-a-week-video",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T20:22:24+00:00"
+      "published_at": "2026-12-07T02:59:26+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
-      "title_zh": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
-      "summary": "After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+      "title_original": "India's Stock Market Bulls Retain Upper Hand After Rate Hike",
+      "title_zh": "India's Stock Market Bulls Retain Upper Hand After Rate Hike",
+      "summary": "Indian stock market took the RBI’s jumbo rate hike in its stride on Friday, choosing to focus on the sharper upgrade to its full-year growth forecast rather than the more modest increase in its inflation estimate. Here's what Bloomberg's Anthony Stephens is watching out for this week. \n (Source: Blo",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/indian-market-bulls-retain-upper-hand-after-rate-hike-video",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T20:00:00+00:00"
+      "published_at": "2026-12-07T02:54:30+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
-      "title_zh": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
-      "summary": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+      "title_original": "'Strong for Australia and Strong for China': Fortescue Founder on China Iron Ore Dispute",
+      "title_zh": "'Strong for Australia and Strong for China': Fortescue Founder on China Iron Ore Dispute",
+      "summary": "Fortescue Founder and Executive Chairman Andrew Forrest says a dispute over iron ore could have serious consequences for Australia’s economy. Speaking on Bloomberg Television, he argues that Australia must protect its finite mineral resources while pursuing a lasting agreement with China rather than",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/fortescue-founder-on-china-iron-ore-dispute-video",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T16:26:55+00:00"
+      "published_at": "2026-12-07T02:44:28+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "By The Way: Headlines You May Have Missed",
-      "title_zh": "By The Way: Headlines You May Have Missed",
-      "summary": "Ad space on your family home walls, co-owning a home with friends, and location tracking in relationships: Join Lisa Mateo, Christina Ruffini and Tim Stenovec for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
+      "title_original": "India Private Banks Narrow Gap With State Lenders as Rates Rise",
+      "title_zh": "India Private Banks Narrow Gap With State Lenders as Rates Rise",
+      "summary": "A larger share of private lenders’ loans is linked to interest rates that change according to market rates.",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/india-private-banks-narrow-gap-with-state-lenders-as-rates-rise",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T16:23:17+00:00"
+      "published_at": "2026-12-07T02:38:01+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Supreme Court Weighs Gun Bans and Deportation Rules",
-      "title_zh": "Supreme Court Weighs Gun Bans and Deportation Rules",
-      "summary": "Bloomberg News Supreme Court reporter Greg Stohr joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss the court’s refusal to halt the scheduled execution of the Fort Hood shooter and its consideration of state bans on semiautomatic rifles. He also examines an upcoming ",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/supreme-court-weighs-gun-bans-and-deportation-rules-video",
+      "title_original": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+      "title_zh": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+      "summary": "Gold declined after three days of gains, as stocks lost momentum and investors weighed the prospects for interest-rate hikes ahead of the Federal Reserve’s last meeting of the year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T15:54:36+00:00"
+      "published_at": "2026-12-06T23:32:20+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
-      "title_zh": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
-      "summary": "Jackie Soffer, chief executive officer of Turnberry Associates, spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about how she infuses art and culture into her real estate development projects and at the Aventura Mall. (Source: Bloomberg)",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video",
+      "title_original": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "title_zh": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "summary": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T15:38:35+00:00"
+      "published_at": "2026-12-07T01:31:08+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Former Ambassadors Weigh Trump’s Global Strategy",
-      "title_zh": "Former Ambassadors Weigh Trump’s Global Strategy",
-      "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine, tensions with Russia and uncertainty surrounding the conflict with Iran. Speakin",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
+      "title_original": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+      "title_zh": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+      "summary": "The Malaysian ringgit risks extending its slide past a one-year low as US tariff threats, tighter chip curbs and Federal Reserve rate-hike bets weigh on sentiment, strategists say.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T15:11:25+00:00"
+      "published_at": "2026-12-06T23:00:00+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "How a $1 Trillion Fund Thinks About Investing for Generations",
-      "title_zh": "How a $1 Trillion Fund Thinks About Investing for Generations",
-      "summary": "GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Anthropic, and why it also owns a short-line railroad that's been around for over 2",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
+      "title_original": "India Closing Auction Reset Faces Market Test After Rocky Start",
+      "title_zh": "India Closing Auction Reset Faces Market Test After Rocky Start",
+      "summary": "India’s revamped rules aimed at curbing abrupt price swings in the final minutes of stock trading take effect Monday, testing traders’ confidence in the modified closing auction system after the initial rollout in August triggered a backlash.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/india-closing-auction-reset-faces-market-test-after-rocky-start",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T15:03:56+00:00"
+      "published_at": "2026-12-07T01:00:00+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
-      "title_zh": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
-      "summary": "Seta Kiremidjian, head of global markets for Southern US at Bank of America. She spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about the wealth migration into South Florida and how that growth is likely to continue in coming years as the region becomes a financial hub. (Source: Bloombe",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
+      "title_original": "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
+      "title_zh": "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
+      "summary": "Oxford Economics Head of Asia Economics Louise Loo expects the Federal Reserve to raise interest rates by 25 basis points this week, arguing that gradual disinflation makes a larger half-point move unlikely. She speaks after US employers unexpectedly shed jobs in November and the unemployment rate f",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T14:57:41+00:00"
+      "published_at": "2026-12-07T00:40:00+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Americans Are Stacking Buy Now, Pay Later Loans",
-      "title_zh": "Americans Are Stacking Buy Now, Pay Later Loans",
-      "summary": "Bloomberg News reporter Josyana Joshua joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain how Americans are increasingly stacking buy now, pay later loans to cover everyday expenses, including groceries, utilities and rent. She examines how overlapping payment schedu",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
+      "title_original": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+      "title_zh": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+      "summary": "Bond investors are the most divided over the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T14:43:32+00:00"
+      "published_at": "2026-12-06T19:53:07+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
-      "title_zh": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
-      "summary": "Losses at Arini Capital Management’s main hedge fund continued in November, taking declines to 35% for the year, according to a person familiar with the matter.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
+      "title_original": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
+      "title_zh": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
+      "summary": "Ingenia Communities Group shares sank as much 13% after Warburg Pincus’s decision not to proceed with its earlier takeover bid sowed uncertainty around the firm’s future.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T14:14:24+00:00"
+      "published_at": "2026-12-06T22:46:08+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Midwest Steel Hub Gets More Pollution Under Trump",
-      "title_zh": "Midwest Steel Hub Gets More Pollution Under Trump",
-      "summary": "In Gary, Indiana, the city’s industrial base is a source of pride, but also of contamination. Tougher US pollution controls for steel and iron plants were set to help, but Trump officials in 2025 postponed them. Bloomberg’s Leslie Kaufman speaks to Gary residents to explain the repercussion of those",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/midwest-steel-hub-gets-more-pollution-under-trump",
+      "title_original": "Monex Group CEO on Opportunities in Crypto, AI",
+      "title_zh": "Monex Group CEO on Opportunities in Crypto, AI",
+      "summary": "Monex Group CEO Yuko Seimei says the company is leveraging AI-powered trading tools and integrating AI into its brokerage services, while pursuing growth opportunities in digital assets. Seimei spoke with Bloomberg News' Ryo Horiuchi on the sidelines of Bloomberg Invest Tokyo. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/monex-group-ceo-on-opportunities-in-crypto-ai-video",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T13:43:31+00:00"
+      "published_at": "2026-12-06T23:41:11+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Trump’s Defense Vision Meets a Divided Congress",
-      "title_zh": "Trump’s Defense Vision Meets a Divided Congress",
-      "summary": "On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in the US rivalry with China and his selection of Mike Waltz as press secretary. Gura, a host of Bloomberg This Weekend alon",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+      "title_original": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+      "title_zh": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+      "summary": "Electric vehicle sales in Thailand are getting a boost as consumers look to upgrade or trade in their combustion engine models ahead of tax changes coming into effect early next year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T13:15:27+00:00"
+      "published_at": "2026-12-06T23:07:48+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-      "title_zh": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-      "summary": "Former IBM CEO Sam Palmisano and Lise Buyer of Class V Group discuss what went wrong with Nvidia's corporate governance, why the board should have had a succession plan, and what the fallout means for AI companies like Anthropic and OpenAI. (Source: Bloomberg)",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
+      "title_original": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
+      "title_zh": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
+      "summary": "Hedge funds have turned bearish on the Australian dollar for the first time in a year as concerns over the artificial-intelligence trade and expectations for interest-rate cuts threaten to deepen the currency’s decline.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T13:03:02+00:00"
+      "published_at": "2026-12-06T23:02:29+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
-      "title_zh": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
-      "summary": "Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
+      "title_original": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
+      "title_zh": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
+      "summary": "Overseas traders are increasingly acting to protect themselves from a further drop in the yuan against the dollar, reflecting growing expectations of US interest-rate hikes and China’s efforts to slow its currency’s gains.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T10:59:54+00:00"
+      "published_at": "2026-12-06T23:00:00+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-      "title_zh": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-      "summary": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the United Arab Emirates’ Fujairah port, raising fresh concerns over the safety of commercial shipping in the region.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+      "title_original": "Slovenians Vote Against Plan to Ease Tax Burden on Richest",
+      "title_zh": "Slovenians Vote Against Plan to Ease Tax Burden on Richest",
+      "summary": "Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-05T10:35:45+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "Investors Ditched Bullish European Stocks Call and Got Burned",
-      "title_zh": "Investors Ditched Bullish European Stocks Call and Got Burned",
-      "summary": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the continent’s already fragile economies, they yanked billions of dollars from the r",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-05T09:00:00+00:00"
+      "published_at": "2026-12-06T19:26:14+00:00"
     },
     {
       "source": "FT",
-      "title_original": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-      "title_zh": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-      "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
-      "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F69def071-0fd9-4dce-9ee7-1360bbc9c895.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Israel’s Eisenkot says he can form government",
+      "title_zh": "Israel’s Eisenkot says he can form government",
+      "summary": "Former military chief’s plan to be put to Knesset vote in a move that could herald end of Benjamin Netanyahu’s long tenure",
+      "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc0b4299f-4383-4b4b-9e25-7ef5b26897a1.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-05T19:33:59+00:00"
+      "published_at": "2026-12-06T21:30:14+00:00"
     },
     {
       "source": "FT",
-      "title_original": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
-      "title_zh": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
-      "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
-      "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffcc55042-8cc8-4f72-822a-4dd0daa12bec.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+      "title_zh": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+      "summary": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+      "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0dc6867b-7fa1-4339-8da3-39d2dd747967.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-05T12:00:09+00:00"
+      "published_at": "2026-12-06T05:00:15+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Warren Buffett and the triumph of the casino",
-      "title_zh": "Warren Buffett and the triumph of the casino",
-      "summary": "Value still matters in an era of frothy technology stocks and social media hype",
-      "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd6227d39-3197-4200-a789-26ef328e8d2c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "The mighty dollar is back",
+      "title_zh": "The mighty dollar is back",
+      "summary": "AI boom and a reversal in US interest rate expectations drive sharp turnaround in the greenback",
+      "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F78ddb7fd-dc27-4e70-9edf-95b3fe78c7e9.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-05T05:00:56+00:00"
+      "published_at": "2026-12-06T05:00:07+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Suffer more to savour more",
-      "title_zh": "Suffer more to savour more",
-      "summary": "The case for winter and other hardships",
-      "url": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2d74d1d0-6a01-41cb-a891-0a2a340b67c6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "How Poland caught up with Japan and Britain",
+      "title_zh": "How Poland caught up with Japan and Britain",
+      "summary": "Economic liberalisation has underpinned the nation’s quiet ascent",
+      "url": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F204db73a-34f0-45b0-a584-b3cbcf6579d6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-05T05:00:57+00:00"
+      "published_at": "2026-12-06T12:00:07+00:00"
     },
     {
       "source": "FT",
-      "title_original": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-      "title_zh": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-      "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
-      "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F42ace7aa-cacb-43e0-a44f-fb5baa043d24.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Wall Street begins 23-hour trading",
+      "title_zh": "Wall Street begins 23-hour trading",
+      "summary": "Start of US stock exchange activity moves up to Asia morning",
+      "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3e0b6c5c-de67-4e35-ba48-1b3272f7801a.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-05T09:50:43+00:00"
+      "published_at": "2026-12-07T03:09:20+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
-      "title_zh": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
-      "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
-      "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa8760784-ec60-4589-bf56-994ba5bca958.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "StanChart suffers digital outage while upgrading security systems",
+      "title_zh": "StanChart suffers digital outage while upgrading security systems",
+      "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
+      "url": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2a20b44b-d7ed-4868-858c-ecb861412a62.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-05T21:31:08+00:00"
+      "published_at": "2026-12-06T15:39:40+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Eric Trump joins New York hedge fund targeting ‘special situations’",
-      "title_zh": "Eric Trump joins New York hedge fund targeting ‘special situations’",
-      "summary": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
-      "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F27792cd6-146d-4bde-86f6-a6c62fbe6b43.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
+      "title_zh": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
+      "summary": "Outgoing UN ambassador will need all his diplomatic skills as press secretary in the final fraught years of the administration",
+      "url": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F530780f5-f46e-4a66-baf0-0e2c3fab4916.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-05T15:37:42+00:00"
+      "published_at": "2026-12-07T01:40:27+00:00"
     },
     {
       "source": "FT",
-      "title_original": "US military executes Fort Hood murderer by firing squad",
-      "title_zh": "US military executes Fort Hood murderer by firing squad",
-      "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
-      "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F794d2b2c-7025-4c0b-b772-70d93a3c628c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Crashed US F-16 was mistakenly shot down by American aircraft",
+      "title_zh": "Crashed US F-16 was mistakenly shot down by American aircraft",
+      "summary": "Military says pilot is in good condition after friendly fire incident over Strait of Hormuz",
+      "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F005b0c8c-0fc9-4f71-bd69-1bad700e7530.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-05T21:07:45+00:00"
+      "published_at": "2026-12-06T21:28:58+00:00"
+    },
+    {
+      "source": "FT",
+      "title_original": "Trump is running out of time in Iran as Democrats vow to defund his war",
+      "title_zh": "Trump is running out of time in Iran as Democrats vow to defund his war",
+      "summary": "Lawmakers in new Congress could force a US withdrawal by blocking funds",
+      "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F7eb7af1d-990d-4a37-aacc-7fd32a758d90.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "category": "其他",
+      "published_at": "2026-12-06T11:12:24+00:00"
+    },
+    {
+      "source": "FT",
+      "title_original": "Man City leaders rebuked in full misconduct ruling",
+      "title_zh": "Man City leaders rebuked in full misconduct ruling",
+      "summary": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+      "url": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd3afad21-d9ec-4371-a630-f329ec96a158.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "category": "其他",
+      "published_at": "2026-12-06T17:28:28+00:00"
+    },
+    {
+      "source": "FT",
+      "title_original": "Six things we learnt from the Man City ruling",
+      "title_zh": "Six things we learnt from the Man City ruling",
+      "summary": "The dossier says that a wide circle of executives knew about the ‘disguised funding’ scheme even as the club kept auditors in the dark",
+      "url": "https://www.ft.com/content/2dff77a2-82ba-4aa1-8c14-b13475bd8223?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F91e6b9d9-ee24-4682-beea-49f12ed9c11b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "category": "其他",
+      "published_at": "2026-12-06T20:41:00+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "New GM patent extends winter range by using brakes to heat the cabin",
+      "title_zh": "New GM patent extends winter range by using brakes to heat the cabin",
+      "summary": "Electric vehicles tend to lose range in extreme cold weather – but most of that loss is due to the energy spent trying to heat the car’s cabin. A new patent from General Motors claims to slash that range loss by harnessing the heat generated during braking to keep the cabin warm.\n\n\n\n more…",
+      "url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/gm-patent_brakes.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "category": "其他",
+      "published_at": "2026-12-07T00:45:24+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
+      "title_zh": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
+      "summary": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride AB have set their sights on the snowy slopes withe launch of an L4 autonomous tracked vehicle designed to deliver essential supplies to some of the most remote communities in some of the",
+      "url": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/einride_snow_MAIN.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "category": "其他",
+      "published_at": "2026-12-06T23:02:56+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+      "title_zh": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+      "summary": "Tesla is using its customer email list to sell a SpaceX product. Owners in the US and Canada are getting a Tesla “Holiday offer” for a $99 Starlink Mini and a free first month of Roam satellite internet, valid through December 31.\n\n\n\nThe timing is awkward. Tesla’s board is in the middle of negotiati",
+      "url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-starlink-mini-model-y.jpg?quality=82&#038;strip=all&#038;w=1200",
+      "category": "其他",
+      "published_at": "2026-12-06T17:06:30+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
+      "title_zh": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
+      "summary": "If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything.\n\n\n\nAnd that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by",
+      "url": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2024/10/ride1up-roadster-V3-header-e-bike.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "category": "其他",
+      "published_at": "2026-12-06T14:56:06+00:00"
     },
     {
       "source": "Electrek",
@@ -997,7 +1037,7 @@
       "title_zh": "Why NYC is trying to ban street-legal e-bikes",
       "summary": "New York City is moving to ban an entire class of electric bicycles that, until now, have been perfectly street legal.\n\n\n\n more…",
       "url": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2025/07/NYC-bike-street-header.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/nyc-new-york-delivery-e-bike-header-1.jpg?quality=82&#038;strip=all&#038;w=1600",
       "category": "其他",
       "published_at": "2026-12-05T18:18:16+00:00"
     },
@@ -1055,7 +1095,7 @@
       "source": "Electrek",
       "title_original": "Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting",
       "title_zh": "Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting",
-      "summary": "In the Electrek Podcast, we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss important new comments made by Elon Musk at Tesla’s shareholder meeting, Ford’s ADAS plans for Fathom, the second end to the Chevy Bolt EV, and more.\n\n\n\n ",
+      "summary": "In the Electrek Podcast, we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss important new comments made by Elon Musk at Tesla’s shareholder meeting, Ford’s ADAS plans for Fathom, the second end to the Chevy Bolt EV, and more.\n\n\n\n\n",
       "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
       "image_url": "https://electrek.co/wp-content/uploads/sites/3/2017/12/business_card-1.jpg?quality=82&#038;strip=all&#038;w=1600",
       "category": "其他",
@@ -1130,46 +1170,6 @@
       "image_url": "https://electrek.co/wp-content/uploads/sites/3/2025/02/Tesla-FSd-China.png?w=1600",
       "category": "其他",
       "published_at": "2026-12-04T15:04:42+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "NYC just voted to ban its fastest street-legal e-bikes",
-      "title_zh": "NYC just voted to ban its fastest street-legal e-bikes",
-      "summary": "New York City is moving to eliminate Class 3 electric bicycles from its streets, after the City Council voted this week to ban both the sale and eventual operation of the faster category of legal e-bikes.\n\n\n\n more…",
-      "url": "https://electrek.co/2026/12/04/nyc-just-voted-to-ban-its-fastest-street-legal-e-bikes/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2025/07/nyc-bike-lane-header.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "category": "其他",
-      "published_at": "2026-12-04T13:36:15+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
-      "title_zh": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
-      "summary": "Elon Musk told shareholders at Tesla’s 2026 annual meeting today that the company is selling its first Cybercabs this month “partly to fulfill a personal bet.” That’s his long-running wager with YouTuber Marques Brownlee (MKBHD), which runs out on December 31.\n\n\n\nHis other Cybercab answers didn’t he",
-      "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/02/MKBHD-Tesla-Cybercan-Elon-Musk.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "category": "其他",
-      "published_at": "2026-12-04T00:41:14+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
-      "title_zh": "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
-      "summary": "Some Texas homeowners could get whole-home battery backup and earn $2,100 in electricity bill credits over five years under a new virtual power plant (VPP) pilot from Enphase Energy and Vistra. The program also gives homeowners who choose a prepaid lease an option to own the battery outright after f",
-      "url": "https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/03/enphase_battery.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "category": "其他",
-      "published_at": "2026-12-03T23:29:10+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Toyota adds a $1,000 discount and 0% APR to its bigger bZ Woodland electric SUV",
-      "title_zh": "Toyota adds a $1,000 discount and 0% APR to its bigger bZ Woodland electric SUV",
-      "summary": "Toyota is sweetening the deal on its bigger bZ Woodland this month with $1,000 off and 0% APR, making the more powerful electric SUV look like an even better buy than the standard Toyota bZ.\n\n\n\n more…",
-      "url": "https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Toyota-bZ-electric-SUV-offers-1.jpeg?quality=82&#038;strip=all&#038;w=1400",
-      "category": "其他",
-      "published_at": "2026-12-03T22:33:21+00:00"
     }
   ]
 }
