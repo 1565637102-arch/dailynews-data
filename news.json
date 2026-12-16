@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-15T16:18:43.235748+00:00",
+  "updated_at": "2026-12-16T10:00:26.818292+00:00",
   "articles": [
+    {
+      "source": "BBC中文",
+      "title_original": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
+      "title_zh": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
+      "summary": "在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。",
+      "url": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T06:17:12+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "Nvidia醜聞會否讓競爭對手得利？",
+      "title_zh": "Nvidia醜聞會否讓競爭對手得利？",
+      "summary": "Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？",
+      "url": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T00:16:16+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
+      "title_zh": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
+      "summary": "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。",
+      "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f09/live/be81c890-f898-11f1-bf9a-b5a2f62eb40e.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:13+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "唐寧街調查英國大使特朗普簡報如何外洩",
+      "title_zh": "唐寧街調查英國大使特朗普簡報如何外洩",
+      "summary": "《泰晤士報》詳細披露了披露了英國駐美大使向首相貝安德提交的一份備忘錄。",
+      "url": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T03:50:25+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
+      "title_zh": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
+      "summary": "Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。",
+      "url": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T04:48:17+00:00"
+    },
     {
       "source": "BBC中文",
       "title_original": "普京在G20發表演說後  特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」",
@@ -10,6 +60,16 @@
       "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
       "category": "其他",
       "published_at": "2026-12-15T09:25:34+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "特斯拉自動駕駛系統獲准在歐盟全境使用",
+      "title_zh": "特斯拉自動駕駛系統獲准在歐盟全境使用",
+      "summary": "特斯拉表示，這項批准是有關技術朝着向英國推出邁出了「積極一步」，但倡議人士對其安全性提出疑慮。",
+      "url": "https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T04:32:29+00:00"
     },
     {
       "source": "BBC中文",
@@ -23,36 +83,6 @@
     },
     {
       "source": "BBC中文",
-      "title_original": "從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
-      "title_zh": "從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
-      "summary": "英國首相與中國領導人的首次會面似乎表明，英國已準備好與北京建立更加可預測的關係。",
-      "url": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f480/live/84dd0c60-f84f-11f1-ae46-4134ff9a5fd1.jpg",
-      "category": "其他",
-      "published_at": "2026-12-15T09:02:03+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "億萬富翁巴菲特遺產：長期服務員工獲10萬至逾百萬元",
-      "title_zh": "億萬富翁巴菲特遺產：長期服務員工獲10萬至逾百萬元",
-      "summary": "這名傳奇慈善家的妻子將獲得1億美元，而他的三名子女每人將繼承2,000萬美元——這僅佔他估計財產總額的不到 1%。",
-      "url": "https://www.bbc.com/zhongwen/articles/cmze745xj098o/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
-      "category": "其他",
-      "published_at": "2026-12-15T07:49:24+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "G20峰會：普京稱烏克蘭戰爭「並非入侵」  貝安德敦促他「立即停止殺戮」",
-      "title_zh": "G20峰會：普京稱烏克蘭戰爭「並非入侵」  貝安德敦促他「立即停止殺戮」",
-      "summary": "普京透過視訊連線向與會的世界領袖發言，稱烏克蘭戰爭「並非入侵」；他還抨擊西方對俄羅斯的制裁。",
-      "url": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
-      "category": "其他",
-      "published_at": "2026-12-15T04:27:03+00:00"
-    },
-    {
-      "source": "BBC中文",
       "title_original": "梁傑財紐約遇襲致死：涉案青少年不認罪",
       "title_zh": "梁傑財紐約遇襲致死：涉案青少年不認罪",
       "summary": "17歲的奈扎亞·加迪斯特（Naizaya Gaddist）將以成年人身份在刑事法庭受審，另外兩名分別13歲和15歲的疑犯則會在家事法庭面對控罪。",
@@ -60,6 +90,16 @@
       "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
       "category": "其他",
       "published_at": "2026-12-15T06:17:36+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
+      "title_zh": "從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
+      "summary": "英國首相與中國領導人的首次會面似乎表明，英國已準備好與北京建立更加可預測的關係。",
+      "url": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f480/live/84dd0c60-f84f-11f1-ae46-4134ff9a5fd1.jpg",
+      "category": "其他",
+      "published_at": "2026-12-15T09:02:03+00:00"
     },
     {
       "source": "BBC中文",
@@ -73,6 +113,16 @@
     },
     {
       "source": "BBC中文",
+      "title_original": "億萬富翁巴菲特遺產：長期服務員工獲10萬至逾百萬元",
+      "title_zh": "億萬富翁巴菲特遺產：長期服務員工獲10萬至逾百萬元",
+      "summary": "這名傳奇慈善家的妻子將獲得1億美元，而他的三名子女每人將繼承2,000萬美元——這僅佔他估計財產總額的不到 1%。",
+      "url": "https://www.bbc.com/zhongwen/articles/cmze745xj098o/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
+      "category": "其他",
+      "published_at": "2026-12-15T07:49:24+00:00"
+    },
+    {
+      "source": "BBC中文",
       "title_original": "「雙城論壇」：蔣萬安連任後首次在台北舉行  有哪些看點？",
       "title_zh": "「雙城論壇」：蔣萬安連任後首次在台北舉行  有哪些看點？",
       "summary": "台北上海城市論壇（雙城論壇）將於本週三舉行。上海代表團此次共有100人來台，包括上海市副市長盧山，但上海市台辦正、副主任均未獲准入境，為歷年首次沒有台辦的領導層參與論壇。",
@@ -80,56 +130,6 @@
       "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5907/live/e91c8ef0-f785-11f1-84cd-075703e9e6b8.jpg",
       "category": "其他",
       "published_at": "2026-12-14T09:13:09+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "中國甘肅地震致61人死亡 應急人員在嚴寒下搜救",
-      "title_zh": "中國甘肅地震致61人死亡 應急人員在嚴寒下搜救",
-      "summary": "中國西北部甘肅省發生5.8級地震，另有上百人受傷。",
-      "url": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
-      "category": "其他",
-      "published_at": "2026-12-14T05:18:31+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "G20峰會：特朗普如何將邁阿密變成全球政治中心",
-      "title_zh": "G20峰會：特朗普如何將邁阿密變成全球政治中心",
-      "summary": "特朗普（川普）重返白宮後，持續把邁阿密變成世界政治中心：G20將在他的私人度假村舉行，但利益衝突爭議再起。",
-      "url": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a54b/live/4c3783d0-f5ad-11f1-a91f-914b36730f79.jpg",
-      "category": "其他",
-      "published_at": "2026-12-14T04:34:53+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中",
-      "title_zh": "白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中",
-      "summary": "白金漢宮曾私下警告，安德魯信賴的理財人曾赴平壤討論金氏家族財富，引發王室尷尬疑慮。",
-      "url": "https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
-      "category": "其他",
-      "published_at": "2026-12-14T07:45:36+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
-      "title_zh": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
-      "summary": "英國首相貝安德告訴記者，他不會離場抗議，而是繼續與會，並譴責俄羅斯入侵烏克蘭。",
-      "url": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ffda/live/0fc87bc0-f71f-11f1-8809-836296c609cb.png",
-      "category": "其他",
-      "published_at": "2026-12-14T00:28:52+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？",
-      "title_zh": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？",
-      "summary": "習近平抵美出席G20，特朗普未親自接機。白宮提前降低會晤期待，專家分析接待規格及中美關係難有突破的原因。",
-      "url": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg",
-      "category": "其他",
-      "published_at": "2026-12-14T07:16:12+00:00"
     },
     {
       "source": "BBC中文",
@@ -142,10 +142,50 @@
       "published_at": "2026-12-15T15:02:48+00:00"
     },
     {
+      "source": "BBC中文",
+      "title_original": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？",
+      "title_zh": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？",
+      "summary": "習近平抵美出席G20，特朗普未親自接機。白宮提前降低會晤期待，專家分析接待規格及中美關係難有突破的原因。",
+      "url": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg",
+      "category": "其他",
+      "published_at": "2026-12-14T07:16:12+00:00"
+    },
+    {
+      "source": "自由亚洲",
+      "title_original": "特习今年四度会晤 美中战略稳定仍待检验",
+      "title_zh": "特习今年四度会晤 美中战略稳定仍待检验",
+      "summary": "美国总统特朗普与中国国家主席习近平当地时间12月15日晚在佛罗里达州迈阿密举行今年第四次面对面会晤。白宫透露，两人的晚宴及会谈持续约两个半小时。特朗普在会前表示，两人将讨论如何避免出现问题。过去七个月，特朗普与习近平先后在北京、华盛顿、深圳及迈阿密见面。上个月，两人在深圳同意制定美中“建设性战略稳定关系行动计划”。美国贸易代表格里尔（Jamieson Greer）在此次会晤前表示，美方倾向短期延长贸易休战安排，以督促双方履行承诺。在广东研究美中关系的中国学者朱先生16日接受自由亚洲电台采访时表示，美中两国元首如此频繁见面，在两国外交史上极为罕见，说明双方都有意管控分歧，防止关系失控。他说：“不",
+      "url": "https://rfa.org/mandarin/zhengzhi/waijiao/2026/12/16/us-china-relations-trump-xi-jinping-trade-war-strategic-stability-g20-leaders-summit/",
+      "image_url": "https://www.rfa.org/resizer/v2/SJPMI5E4RZDQJAMFVJ7CUZHHY4.JPG?auth=05c7d5db3a6262604450d7569ffab392d329cb8e2fc0eb765b1df8fd0a00e54a&smart=true&width=1500",
+      "category": "其他",
+      "published_at": "2026-12-16T07:15:29+00:00"
+    },
+    {
+      "source": "自由亚洲",
+      "title_original": "美中元首G20晚宴后  AI护栏、贸易休战均未见发布",
+      "title_zh": "美中元首G20晚宴后  AI护栏、贸易休战均未见发布",
+      "summary": "二十国集团（G20）迈阿密峰会12月15日闭幕。美国总统特朗普以晚宴接待中国国家主席习近平。但晚宴之后，原本外界预期可能获得进展的“AI护栏“及贸易休战延长，截至美东时间16日凌晨，都没有发布。此外，新华社在发布的稿件中引述特朗普表示，“美国对台政策不变，且不支持台湾地区领导人的想法和举动”。但目前尚未见到美国官方发表类似信息。建构“AI护栏”只闻楼梯响防止人工智能（AI，美国官方称“超级智能“，SI）失控的安全规则俗称“AI护栏”，这项议题在本届G20峰会上广受关注。例如芬兰总统斯图布呼吁各国共同管控最先进AI模型的风险；意大利总理梅洛尼则主张政府与开发商作出可验证的安全承诺。接任轮值主席国",
+      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/16/g20-china-usa-summit/",
+      "image_url": "https://www.rfa.org/resizer/v2/JI2UBVYGC5EYXIO25VN7G6H5D4.jpg?auth=0bddc3fa5c34b7f186dadbfdd5889ed62fdf06dd8b8bc1c905ddbc7be2d37b3c&smart=true&width=1500",
+      "category": "其他",
+      "published_at": "2026-12-16T06:23:51+00:00"
+    },
+    {
+      "source": "自由亚洲",
+      "title_original": "断供升级！英伟达暂停四款对华芯片 美议员盯上“海外租算力”漏洞",
+      "title_zh": "断供升级！英伟达暂停四款对华芯片 美议员盯上“海外租算力”漏洞",
+      "summary": "美国允许卖给中国的芯片，英伟达也不发货了。路透社12月15日援引知情人士报道，英伟达已通知中国客户，暂停供应四款符合美国出口规定的AI芯片。英伟达还取消了一款新显卡，原定于本月的小批量出货计划。自2022年以来，美国不断收紧先进AI芯片对华出口。为了保住中国市场，英伟达转而销售性能相对较低、符合美国出口规定的产品。即便如此，中国企业的需求依然庞大。仅字节跳动、阿里巴巴和腾讯三家公司，此前就订购了超过300万张英伟达新款显卡，按标价计算，总值超过350亿美元。但如果买不到芯片，就不能使用芯片了吗？其实，算力还可以租。就像远程使用另一台电脑一样，即使AI芯片安装在海外的数据中心，中国企业也可以通过",
+      "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/15/nvidia-china-ai-chip-shipments-compute-rentals/",
+      "image_url": "https://www.rfa.org/resizer/v2/4MABIYEOBBFQXDWVWVASUNE62E.JPG?auth=ce490586ef8a5d772bc99b9ee85dd89fbecb9b20b1ec501e88ae3630c63fa42b&smart=true&width=1500",
+      "category": "其他",
+      "published_at": "2026-12-15T21:20:38+00:00"
+    },
+    {
       "source": "自由亚洲",
       "title_original": "上海市副市长率团抵台参加双城论坛　台湾统独两派人马叫阵",
       "title_zh": "上海市副市长率团抵台参加双城论坛　台湾统独两派人马叫阵",
-      "summary": "第十七届台北上海双城论坛16日登场，上海市副市长卢山访团15日下午抵达台北松山机场，台北市副市长林奕华前往接机，与卢山一同踏出机场。机场外独派团体“台湾国”及“台湾基进”，与亲共政党“中华统一促进党”（统促党）互相叫阵。亲共政党“中华统一促进党”拉红布条欢迎上海访团。(记者张平摄影)上海访团抵台　台湾统派、独派相互叫阵统促党拉起红布条“热烈欢迎上海市卢副市长率团莅临”，并高喊“欢迎欢迎，热烈欢迎”；台湾国与台湾基进则喊“台湾中国，一边一国”，现场情绪相当高昂，访团则是在双方叫阵声中快步上车。台湾国理事长陈峻涵痛批台北市长蒋万安连任后随即公开表态反对台独，是为双城论坛铺路，并以两人名字设计为抗议",
+      "summary": "第十七届台北上海双城论坛16日登场，上海市副市长卢山访团15日下午抵达台北松山机场，台北市副市长林奕华前往接机，与卢山一同踏出机场。机场外独派团体“台湾国”及“台湾基进”，与亲共政党“中华统一促进党”（统促党）互相叫阵。亲共政党“中华统一促进党”拉红布条欢迎上海访团。(记者张平摄影)统促党拉起红布条“热烈欢迎上海市卢副市长率团莅临”，并高喊“欢迎欢迎，热烈欢迎”；台湾国与台湾基进则喊“台湾中国，一边一国”，现场情绪相当高昂，访团则是在双方叫阵声中快步上车。台湾国理事长陈峻涵痛批台北市长蒋万安连任后随即公开表态反对台独，是为双城论坛铺路，并以两人名字设计为抗议标语：“蒋万安卢山真面目，谋统一国共",
       "url": "https://rfa.org/mandarin/podcasts/yataibaodao/2026/12/15/taipei-shanghai-city-forum/",
       "image_url": "https://www.rfa.org/resizer/v2/26KZFMK6INAX7KW3TUOODSAMJ4.png?auth=7a83e718de562c161ae4dd6171ef2f54d3f8520c1219e89e9880abe806742cb3&smart=true&width=1500",
       "category": "其他",
@@ -242,114 +282,104 @@
       "published_at": "2026-12-13T11:28:44+00:00"
     },
     {
-      "source": "自由亚洲",
-      "title_original": "悼念梁杰财 全美上百华社同步集会响应",
-      "title_zh": "悼念梁杰财 全美上百华社同步集会响应",
-      "summary": "从纽约曼哈顿到佛州迈阿密，美国多地12月12日举行游行、集会和守夜，悼念在纽约地铁遇袭身亡的华裔厨师梁杰财（Jacky Jie Cai Liang）。协调行动的美国华人联盟（UCA）宣布，截至11日晚，已超过100座美国城市登记响应。迈阿密现场 从社区安全谈到少年司法集会于12日同步在美国各地举行。在迈阿密市中心的友谊火炬（Torch of Friendship）前，有人举牌要求为梁杰财讨公道，也有人呼吁改革少年司法制度。由于适逢G20峰会即将在周一于迈阿密举行。迈阿密集会主办方、佛州亚裔正义联盟主席商红伟告诉自由亚洲电台，她希望借这场集会，让美国、中国和其他国家的领导人看到，社区安全是许多地",
-      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/13/jackyliang-gather-chinese/",
-      "image_url": "https://www.rfa.org/resizer/v2/PQCJPDURWVGQ5FP7KYRCDOMEEQ.jpeg?auth=ec089f7b8d686cf99d5681ef7bc77a52a08eb1239f7bc6bf96e68b1b92e42d40&smart=true&width=1500",
+      "source": "The Verge",
+      "title_original": "Sky blue is the future of LG’s RGB LED TVs",
+      "title_zh": "Sky blue is the future of LG’s RGB LED TVs",
+      "summary": "\n\n\n\t\n\tThis image LG shared is labeled “AI-generated,” but it’s unclear if that referred only to the picture on the TV or to the entire photo. | Image: LG\t\n\nLG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mout",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-13T00:07:29+00:00"
+      "published_at": "2026-12-16T01:00:00+00:00"
     },
     {
       "source": "The Verge",
-      "title_original": "Public’s new trading platform is built around AI",
-      "title_zh": "Public’s new trading platform is built around AI",
-      "summary": "\n\n\n\t\n\t\t\n\nThe digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools.\nIn an examp",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "title_original": "Gemini’s computer use is now free on Mac",
+      "title_zh": "Gemini’s computer use is now free on Mac",
+      "summary": "\n\n\n\t\n\t\t\n\nGoogle says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out we",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-15T16:03:16+00:00"
+      "published_at": "2026-12-15T21:45:14+00:00"
     },
     {
       "source": "The Verge",
-      "title_original": "The Dia browser is going all in on the split screen",
-      "title_zh": "The Dia browser is going all in on the split screen",
-      "summary": "\n\n\n\t\n\tDia still wants you to use AI — it’s just a little quieter about it. | Screenshot: David Pierce / The Verge\t\n\nThe team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about",
-      "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/CleanShot-2026-12-15-at-9.13.06-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "title_original": "The New York Times reaches AI licensing deal with Google",
+      "title_zh": "The New York Times reaches AI licensing deal with Google",
+      "summary": "\n\n\n\t\n\t\t\n\nThe New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.\nTh",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-15T15:30:00+00:00"
+      "published_at": "2026-12-15T21:09:49+00:00"
     },
     {
       "source": "The Verge",
-      "title_original": "Tesla gets the green light for FSD rollout in Europe",
-      "title_zh": "Tesla gets the green light for FSD rollout in Europe",
-      "summary": "\n\n\n\t\n\tMore European Tesla owners could soon make full use of the vehicle’s Full Self-Driving features. | Photo: Matteo Della Torre / NurPhoto via Getty Images\t\n\nTesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to ro",
-      "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "title_original": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "title_zh": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "summary": "\n\n\n\t\n\tYou can mount the 15-inch Skylight Calendar on a wall or prop it up on a kitchen counter, like so. | Image: Skylight\t\n\nWhether you&#8217;re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. For",
+      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-15T14:57:35+00:00"
+      "published_at": "2026-12-15T20:30:00+00:00"
     },
     {
       "source": "The Verge",
-      "title_original": "Apple begins shipping Mac Minis assembled in Houston",
-      "title_zh": "Apple begins shipping Mac Minis assembled in Houston",
-      "summary": "\n\n\n\t\n\t\t\n\nApple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site, doubling its size, and in today's announcement, new CE",
-      "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268759_Mac_Mini_AKrales_0079.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "title_original": "Grand Theft Auto VI on PS5 is discounted for the first time",
+      "title_zh": "Grand Theft Auto VI on PS5 is discounted for the first time",
+      "summary": "\n\n\n\t\n\tThe redemption code will come in the form of a tracking number. | Image: Rockstar Games\t\n\nOwn a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver",
+      "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-15T14:27:48+00:00"
+      "published_at": "2026-12-15T19:33:05+00:00"
     },
     {
       "source": "The Verge",
-      "title_original": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
-      "title_zh": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
-      "summary": "\n\n\n\t\n\t\t\n\nSpotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year. Today, Spotify is introducing a new Audiobooks Plus add-on",
-      "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spotify.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "title_original": "Bluesky gets an edit button",
+      "title_zh": "Bluesky gets an edit button",
+      "summary": "\n\n\n\t\n\t\t\n\nBluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings &gt; Beta features.\nThe edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images or vide",
+      "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-15T14:18:38+00:00"
+      "published_at": "2026-12-15T19:15:36+00:00"
     },
     {
       "source": "The Verge",
-      "title_original": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
-      "title_zh": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
-      "summary": "\n\n\n\t\n\t\t\n\nPreviously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally becoming more accessible. Insta360's new Toast is sim",
-      "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/toast1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "title_original": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+      "title_zh": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+      "summary": "\n\n\n\t\n\tUnlike most pairs of wireless earbuds, the charging case for Anker’s Soundcore Liberty 5 Pro features a nifty little screen. | Image: The Verge\t\n\nIf you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy,",
+      "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/soundcore-liberty-5-pro-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-15T12:00:00+00:00"
+      "published_at": "2026-12-15T19:04:36+00:00"
     },
     {
       "source": "The Verge",
-      "title_original": "In 2026, AI entertainment was still too sloppy for its own good",
-      "title_zh": "In 2026, AI entertainment was still too sloppy for its own good",
-      "summary": "\n\n\n\t\n\t\t\n\nLast year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of ons",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "title_original": "Of course the Avengers sat down with Kai Cenat",
+      "title_zh": "Of course the Avengers sat down with Kai Cenat",
+      "summary": "\n\n\n\t\n\t\t\n\nAs common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, wh",
+      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&#038;strip=all&#038;crop=36.183750915527,14.69395382032,63.816249084473,85.30604617968",
       "category": "其他",
-      "published_at": "2026-12-15T12:00:00+00:00"
+      "published_at": "2026-12-15T19:00:00+00:00"
     },
     {
       "source": "The Verge",
-      "title_original": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "title_zh": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "summary": "\n\n\n\t\n\t\t\n\nCustom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "title_original": "AI is getting smarter — and better at hiding what it’s up to",
+      "title_zh": "AI is getting smarter — and better at hiding what it’s up to",
+      "summary": "\n\n\n\t\n\t\t\n\nRecent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from ",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-15T11:30:59+00:00"
+      "published_at": "2026-12-15T19:00:00+00:00"
     },
     {
       "source": "The Verge",
-      "title_original": "State AGs sue to block federal rule governing sports betting on prediction markets",
-      "title_zh": "State AGs sue to block federal rule governing sports betting on prediction markets",
-      "summary": "\n\n\n\t\n\t\t\n\nA group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and o",
-      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "title_original": "Muse AI now has a Windows app",
+      "title_zh": "Muse AI now has a Windows app",
+      "summary": "\n\n\n\t\n\t\t\n\nMeta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in Septembe",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-14T23:29:12+00:00"
-    },
-    {
-      "source": "The Verge",
-      "title_original": "Kodiak launches daily driverless freight runs in Texas",
-      "title_zh": "Kodiak launches daily driverless freight runs in Texas",
-      "summary": "\n\n\n\t\n\t\t\n\nKodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.\nThe inaugural run took place December 5th, capping four years of supervised testing across 800,000 m",
-      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "category": "其他",
-      "published_at": "2026-12-14T22:00:00+00:00"
+      "published_at": "2026-12-15T18:46:25+00:00"
     },
     {
       "source": "Ars Technica",
@@ -363,6 +393,196 @@
     },
     {
       "source": "Wired",
+      "title_original": "HBO Max Promo Code: 50% Off | December 2026",
+      "title_zh": "HBO Max Promo Code: 50% Off | December 2026",
+      "summary": "Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.",
+      "url": "https://www.wired.com/story/max-promo-code/",
+      "image_url": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
+      "title_zh": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
+      "summary": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
+      "url": "https://www.wired.com/story/total-wireless-promo-code/",
+      "image_url": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "LG Promo Code: 20% Off for December 2026",
+      "title_zh": "LG Promo Code: 20% Off for December 2026",
+      "summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+      "url": "https://www.wired.com/story/lg-promo-code/",
+      "image_url": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Home Depot Promo Codes: 30% Off in December 2026",
+      "title_zh": "Home Depot Promo Codes: 30% Off in December 2026",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "image_url": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Dell Coupon Codes: 20% Off for December 2026",
+      "title_zh": "Dell Coupon Codes: 20% Off for December 2026",
+      "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+      "url": "https://www.wired.com/story/dell-coupon-code/",
+      "image_url": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Nike Promo Codes and Discounts: 30% for December 2026",
+      "title_zh": "Nike Promo Codes and Discounts: 30% for December 2026",
+      "summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
+      "url": "https://www.wired.com/story/nike-promo-code/",
+      "image_url": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Therabody Promo Codes: 15% Off December 2026",
+      "title_zh": "Therabody Promo Codes: 15% Off December 2026",
+      "summary": "Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.",
+      "url": "https://www.wired.com/story/therabody-promo-code/",
+      "image_url": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Mountain Hardwear Coupon Code 15% Off December 2026",
+      "title_zh": "Mountain Hardwear Coupon Code 15% Off December 2026",
+      "summary": "High-performance mountaineering and hiking apparel doesn't have to break the bank.",
+      "url": "https://www.wired.com/story/mountain-hardwear-promo-codes/",
+      "image_url": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Motorola Coupon Code for December 2026",
+      "title_zh": "Motorola Coupon Code for December 2026",
+      "summary": "Upgrade your smartphone for less with the latest Motorola promo codes, free shipping offers, and exclusive seasonal discounts.",
+      "url": "https://www.wired.com/story/motorola-coupon-code/",
+      "image_url": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Ulta Promo Codes: Up to 20% Off in December 2026",
+      "title_zh": "Ulta Promo Codes: Up to 20% Off in December 2026",
+      "summary": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
+      "url": "https://www.wired.com/story/ulta-coupon/",
+      "image_url": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Vimeo Promo Codes: 40% Off This December 2026",
+      "title_zh": "Vimeo Promo Codes: 40% Off This December 2026",
+      "summary": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.",
+      "url": "https://www.wired.com/story/vimeo-promo-code/",
+      "image_url": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Alo Discount Code: 20% Off December 2026",
+      "title_zh": "Alo Discount Code: 20% Off December 2026",
+      "summary": "Refresh your workout wardrobe. Save on buttery-soft leggings, chic streetwear, and activewear essentials with verified Alo Yoga discount codes, free shipping, and loyalty program perks.",
+      "url": "https://www.wired.com/story/alo-yoga-discount-code/",
+      "image_url": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Groupon Promo Codes: 60% Off in December 2026",
+      "title_zh": "Groupon Promo Codes: 60% Off in December 2026",
+      "summary": "Unlock up to 60% off, 40% off packages, and 20% off with top Groupon coupon codes. Explore coupons to save extra on travel getaways, holiday gifts, spa days, and event tickets.",
+      "url": "https://www.wired.com/story/groupon-promo-code/",
+      "image_url": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "eBay Coupons: 20% Off in December 2026",
+      "title_zh": "eBay Coupons: 20% Off in December 2026",
+      "summary": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
+      "url": "https://www.wired.com/story/ebay-coupon-code/",
+      "image_url": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Dyson Promo Codes: 25% Off in December 2026",
+      "title_zh": "Dyson Promo Codes: 25% Off in December 2026",
+      "summary": "Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.",
+      "url": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
+      "image_url": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png",
+      "category": "其他",
+      "published_at": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+      "title_zh": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+      "summary": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
+      "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+      "image_url": "https://media.wired.com/photos/6b2164286a2ca0fdd70b4c2f/master/pass/GettyImages-2263567035.jpg",
+      "category": "其他",
+      "published_at": "2026-12-15T20:01:22+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+      "title_zh": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+      "summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
+      "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+      "image_url": "https://media.wired.com/photos/6b217c170c302c1372c0878b/master/pass/GettyImages-2275272770.jpg",
+      "category": "其他",
+      "published_at": "2026-12-15T19:03:50+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+      "title_zh": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+      "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
+      "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
+      "image_url": "https://media.wired.com/photos/6b2167794fcf86ab6fd47037/master/pass/GettyImages-2271883052.jpg",
+      "category": "其他",
+      "published_at": "2026-12-15T17:24:20+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+      "title_zh": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+      "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
+      "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+      "image_url": "https://media.wired.com/photos/6b203a72163f23a2bd684248/master/pass/Big-Interview-UV-Solo-Zach-Reitano-Business.jpg",
+      "category": "其他",
+      "published_at": "2026-12-15T16:42:22+00:00"
+    },
+    {
+      "source": "Wired",
       "title_original": "Science Corp. Is Making a ‘Living’ Brain Implant",
       "title_zh": "Science Corp. Is Making a ‘Living’ Brain Implant",
       "summary": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
@@ -372,200 +592,150 @@
       "published_at": "2026-12-15T16:00:00+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
-      "title_zh": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
-      "summary": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
-      "url": "https://www.wired.com/story/gifts-for-friends/",
-      "image_url": "https://media.wired.com/photos/6b207279f60c7c4b261cadc9/master/pass/Be-the-Friend-Who-Gives-the-Good-Gifts.jpg",
+      "source": "TechCrunch",
+      "title_original": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "title_zh": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T12:30:00+00:00"
+      "published_at": "2026-12-16T06:45:18+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
-      "title_zh": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
-      "summary": "I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.",
-      "url": "https://www.wired.com/story/best-wireless-earbuds/",
-      "image_url": "https://media.wired.com/photos/6b206ac7e5f15051fbcab418/master/pass/The-Best-Wireless-Earbuds-I%E2%80%99ve-Tested-After-Hundreds-of-Hours-of-Listening.jpg",
+      "source": "TechCrunch",
+      "title_original": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "title_zh": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T12:02:00+00:00"
+      "published_at": "2026-12-16T03:42:00+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "11 Peculiar Gifts Sure to Please the Weirdest Person You Know",
-      "title_zh": "11 Peculiar Gifts Sure to Please the Weirdest Person You Know",
-      "summary": "The oddball in your life will love you that much more.",
-      "url": "https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know/",
-      "image_url": "https://media.wired.com/photos/6b1abd87370c3679bc2f53d8/master/pass/Gift%20Guide%203.jpg",
+      "source": "TechCrunch",
+      "title_original": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "title_zh": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T11:30:00+00:00"
+      "published_at": "2026-12-16T00:30:00+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More",
-      "title_zh": "Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More",
-      "summary": "If your friend is in the depths of newborn survival, these gifts and gadgets can go a long way to help make parenting a little easier.",
-      "url": "https://www.wired.com/story/gifts-for-parents-2026/",
-      "image_url": "https://media.wired.com/photos/6b0148e905903ab357a102a6/master/pass/The-Best-Gifts-for-New-Parents-(and-Their-Little-One).jpg",
+      "source": "TechCrunch",
+      "title_original": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "title_zh": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T11:15:00+00:00"
+      "published_at": "2026-12-16T00:28:40+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
-      "title_zh": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
-      "summary": "While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.",
-      "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
-      "image_url": "https://media.wired.com/photos/6b2061f6117e5bddd03ec5ab/master/pass/Science_How%20Much%20Energy%20It%20Would%20Take%20to%20Make%20Elon%E2%80%99s%20Space%20Data%20Center%20Dream%20a%20Reality_v1.jpg",
+      "source": "TechCrunch",
+      "title_original": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "title_zh": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T11:00:00+00:00"
+      "published_at": "2026-12-15T23:48:41+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)",
-      "title_zh": "26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)",
-      "summary": "When you need something that’s as mannishly masculinized as you can get for the Man™ in your life, we have you covered.",
-      "url": "https://www.wired.com/gallery/best-gifts-for-manly-men-2026/",
-      "image_url": "https://media.wired.com/photos/6ad2adfc85712117ad7fac60/master/pass/The%20Best%20Gifts%20for%20Men,%20Manly%20Men,%20and%20Menly%20Man%20Men%20top%20art%20SOURCE%20Amazon-Home%20Depot.jpg",
+      "source": "TechCrunch",
+      "title_original": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "title_zh": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T10:45:00+00:00"
+      "published_at": "2026-12-15T23:35:00+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
-      "title_zh": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
-      "summary": "Three Anker chargers are all you need to power your gadgets.",
-      "url": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/",
-      "image_url": "https://media.wired.com/photos/6b2061d0f166c60da9735af8/master/pass/You%E2%80%99ll-Want-to-Steal-My-4-Piece-Charging-Kit-for-Travel.jpg",
+      "source": "TechCrunch",
+      "title_original": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "title_zh": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T10:45:00+00:00"
+      "published_at": "2026-12-15T21:34:10+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
-      "title_zh": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
-      "summary": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
-      "url": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
-      "image_url": "https://media.wired.com/photos/685f456cde3ddb7f4c50fa01/master/pass/Update-%20The%20Best%203-in-1%20Apple%20Wireless%20Chargers.png",
+      "source": "TechCrunch",
+      "title_original": "A new kind of cyberattack is targeting coding agents",
+      "title_zh": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T10:15:00+00:00"
+      "published_at": "2026-12-15T20:49:47+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "title_zh": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "image_url": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/master/pass/Nano%20Banana%203%20Promo%20(Dark).png",
+      "source": "TechCrunch",
+      "title_original": "Will a cuter robot get physical AI into homes faster?",
+      "title_zh": "Will a cuter robot get physical AI into homes faster?",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T10:00:00+00:00"
+      "published_at": "2026-12-15T20:28:45+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Google Workspace Promo Codes: 14% Off for December 2026",
-      "title_zh": "Google Workspace Promo Codes: 14% Off for December 2026",
-      "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
-      "url": "https://www.wired.com/story/google-workspace-promo-code/",
-      "image_url": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
+      "source": "TechCrunch",
+      "title_original": "AI agents are running into a busywork problem",
+      "title_zh": "AI agents are running into a busywork problem",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T06:00:00+00:00"
+      "published_at": "2026-12-15T19:48:51+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "TurboTax Full Service Coupons This December 2026",
-      "title_zh": "TurboTax Full Service Coupons This December 2026",
-      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-      "url": "https://www.wired.com/story/turbotax-coupon/",
-      "image_url": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+      "source": "TechCrunch",
+      "title_original": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+      "title_zh": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+      "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+      "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T06:00:00+00:00"
+      "published_at": "2026-12-15T18:55:14+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Disney Plus Discount Codes: 52% Off December 2026",
-      "title_zh": "Disney Plus Discount Codes: 52% Off December 2026",
-      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "url": "https://www.wired.com/story/disney-plus-discounts/",
-      "image_url": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
+      "source": "TechCrunch",
+      "title_original": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "title_zh": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "summary": "The fund will value Stripe at $159 billion.",
+      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T06:00:00+00:00"
+      "published_at": "2026-12-15T18:44:04+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "B&H Photo Promo Codes and Deals This December 2026",
-      "title_zh": "B&H Photo Promo Codes and Deals This December 2026",
-      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&amp;H Photo.",
-      "url": "https://www.wired.com/story/bh-photo-coupon/",
-      "image_url": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
+      "source": "TechCrunch",
+      "title_original": "Tesla gets green light to sell its assisted-driving software across the EU",
+      "title_zh": "Tesla gets green light to sell its assisted-driving software across the EU",
+      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T06:00:00+00:00"
+      "published_at": "2026-12-15T17:25:56+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "20% Off Sephora Promo Code | December 2026",
-      "title_zh": "20% Off Sephora Promo Code | December 2026",
-      "summary": "Earn more points on skincare purchases when you use our Sephora coupon.",
-      "url": "https://www.wired.com/story/sephora-promo-code/",
-      "image_url": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg",
+      "source": "TechCrunch",
+      "title_original": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "title_zh": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
+      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T06:00:00+00:00"
-    },
-    {
-      "source": "Wired",
-      "title_original": "30% Off Canon Promo Codes | December 2026",
-      "title_zh": "30% Off Canon Promo Codes | December 2026",
-      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
-      "url": "https://www.wired.com/story/canon-promo-code/",
-      "image_url": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
-      "category": "其他",
-      "published_at": "2026-12-15T06:00:00+00:00"
-    },
-    {
-      "source": "Wired",
-      "title_original": "Columbia Promo Codes: 15% Off | December 2026",
-      "title_zh": "Columbia Promo Codes: 15% Off | December 2026",
-      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
-      "url": "https://www.wired.com/story/columbia-promo-code/",
-      "image_url": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
-      "category": "其他",
-      "published_at": "2026-12-15T06:00:00+00:00"
-    },
-    {
-      "source": "Wired",
-      "title_original": "Valvoline Coupons and Promo Codes for December 2026",
-      "title_zh": "Valvoline Coupons and Promo Codes for December 2026",
-      "summary": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
-      "url": "https://www.wired.com/story/valvoline-coupons/",
-      "image_url": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png",
-      "category": "其他",
-      "published_at": "2026-12-15T06:00:00+00:00"
-    },
-    {
-      "source": "Wired",
-      "title_original": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
-      "title_zh": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
-      "summary": "Save over 25% when you opt for H&amp;R Block’s free online offering, plus a tax pro review.",
-      "url": "https://www.wired.com/story/hr-block-coupon/",
-      "image_url": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
-      "category": "其他",
-      "published_at": "2026-12-15T06:00:00+00:00"
-    },
-    {
-      "source": "Wired",
-      "title_original": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
-      "title_zh": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
-      "summary": "Save on top services at LegalZoom, like LLC registration, incorporation, estate plans, and more with coupons and deals from WIRED.",
-      "url": "https://www.wired.com/story/legalzoom-promo-code/",
-      "image_url": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png",
-      "category": "其他",
-      "published_at": "2026-12-15T06:00:00+00:00"
+      "published_at": "2026-12-15T16:50:53+00:00"
     },
     {
       "source": "TechCrunch",
       "title_original": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
       "title_zh": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
-      "summary": "Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
       "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
       "image_url": null,
       "category": "其他",
@@ -575,7 +745,7 @@
       "source": "TechCrunch",
       "title_original": "Nvidia reportedly pauses AI chip shipments to China",
       "title_zh": "Nvidia reportedly pauses AI chip shipments to China",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "image_url": null,
       "category": "其他",
@@ -585,7 +755,7 @@
       "source": "TechCrunch",
       "title_original": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
       "title_zh": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-      "summary": "The retailer is also waiving delivery fees for Prime members on orders over $25 in most markets through the end of the year.",
+      "summary": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.",
       "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
       "image_url": null,
       "category": "其他",
@@ -615,346 +785,26 @@
       "source": "TechCrunch",
       "title_original": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
       "title_zh": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
       "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
       "image_url": null,
       "category": "其他",
       "published_at": "2026-12-15T12:41:58+00:00"
     },
     {
-      "source": "TechCrunch",
-      "title_original": "Claude now lets you create widgets on iOS and Android",
-      "title_zh": "Claude now lets you create widgets on iOS and Android",
-      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "Bloomberg",
+      "title_original": "Imperial Gains as Tobacco Firm Holds Out for a Better Offer",
+      "title_zh": "Imperial Gains as Tobacco Firm Holds Out for a Better Offer",
+      "summary": "Imperial Brands Plc shares rose Wednesday on a report that rivals Altria Group Inc. and Japan Tobacco Inc. are working on a sweetened offer for the UK tobacco company after an initial approach was rejected.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/japan-tobacco-shares-fall-after-imperial-rejects-initial-bid",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T12:24:20+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "title_zh": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
-      "title_zh": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
-      "summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
-      "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T11:00:00+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-      "title_zh": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
-      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T01:06:42+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "title_zh": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T00:46:47+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-      "title_zh": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
-      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-14T23:13:28+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "title_zh": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-14T20:41:52+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "title_zh": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-14T19:38:11+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "title_zh": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-14T19:32:28+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-      "title_zh": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-14T19:20:57+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-      "title_zh": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
-      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-14T19:13:47+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Disney+ will soon include TikTok videos from fans and creators",
-      "title_zh": "Disney+ will soon include TikTok videos from fans and creators",
-      "summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
-      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-14T18:17:53+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
-      "title_zh": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
-      "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
-      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-14T17:49:03+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "title_zh": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-14T17:00:00+00:00"
+      "published_at": "2026-12-16T00:50:24+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Mercuria Loses Key Tanker Rates Ruling Despite Court Rebuke of Baltic CEO",
-      "title_zh": "Mercuria Loses Key Tanker Rates Ruling Despite Court Rebuke of Baltic CEO",
-      "summary": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate in the wake of the Iran war, even as a London judge rebuked senior executives at the benchmark’s publisher over their handling of a rate they knew to be out of touch with market reality.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T14:14:25+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "Chipotle Grill Backlash; Cloudflare Moves on Deal News | Stock Movers",
-      "title_zh": "Chipotle Grill Backlash; Cloudflare Moves on Deal News | Stock Movers",
-      "summary": "On this episode of Stock Movers:\n\n- Chipotle (CMG) shares fell after the company caught social-media backlash for use of Teflon coatings on their grills. In a statement, Chipotle said third-party testing supported the safety of its grills, but that “guests’ trust matters most.” Chipotle will remove ",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-15/chipotle-grill-backlash-cloudflare-moves-on-deal-news-video",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T16:10:14+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "Private School in Rich Tech Enclave Eyes $60 Million Muni Sale",
-      "title_zh": "Private School in Rich Tech Enclave Eyes $60 Million Muni Sale",
-      "summary": "A Catholic school in San Francisco that counts Dianne Feinstein and Ron Conway as alumni is aiming to sell up to $60 million in municipal bonds to help finance a new sports center.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/private-school-in-rich-tech-enclave-eyes-60-million-muni-sale",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T16:06:05+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "Brazil, Canada and Mexico Launch Group to Curb Trump’s Influence",
-      "title_zh": "Brazil, Canada and Mexico Launch Group to Curb Trump’s Influence",
-      "summary": "Brazil, Canada and Mexico formed a partnership to tackle trade and organized crime issues in a push to counter President Donald Trump’s attempts to assert control over the Americas.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/brazil-canada-and-mexico-launch-group-to-curb-trump-s-influence",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T16:04:04+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "South Africa Arrests Three in Bid to Free Russia-Linked Fugitive",
-      "title_zh": "South Africa Arrests Three in Bid to Free Russia-Linked Fugitive",
-      "summary": "South African authorities arrested three people accused of trying to bribe a magistrate to secure the release of an influencer tied to an attempted coup in Benin and Russian funding.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/south-africa-arrests-three-in-bid-to-free-russia-linked-fugitive",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T15:56:13+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "US Stocks Fall on Rate Hike Concerns; Oracle Soars on Earnings",
-      "title_zh": "US Stocks Fall on Rate Hike Concerns; Oracle Soars on Earnings",
-      "summary": "US equities gave up earlier gains and were trading in the red on Tuesday, after data pointing to persistent inflation bolstered the case for the Federal Reserve to continue raising interest rates.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T12:43:59+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "Peru Growth Slows More Than Expected as El Niño Takes Toll",
-      "title_zh": "Peru Growth Slows More Than Expected as El Niño Takes Toll",
-      "summary": "Peru’s economy grew less than expected in October, as unusual weather hit agriculture and fishing, and mining output fell for a third straight month.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/peru-growth-slows-more-than-expected-as-el-nino-takes-toll",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T15:52:40+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "US Stocks Drop as Concerns About Fed, AI Linger: Markets Wrap",
-      "title_zh": "US Stocks Drop as Concerns About Fed, AI Linger: Markets Wrap",
-      "summary": "US stocks declined as traders remain worried about the artificial intelligence build-out and the prospect of further interest-rate increases by the Federal Reserve.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-14T22:19:53+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "India, US to Deepen Economic Security Ties Under Trade Pact",
-      "title_zh": "India, US to Deepen Economic Security Ties Under Trade Pact",
-      "summary": "India and the US have agreed to cooperate on screening investments for national security purposes, as part of the interim trade deal the two countries announced Monday, a senior trade official said in New Delhi.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-us-to-deepen-economic-security-ties-under-trade-pact",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T15:41:13+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "BP Lifts Lid on Trading Unit’s $5 Billion-a-Year Profit Haul",
-      "title_zh": "BP Lifts Lid on Trading Unit’s $5 Billion-a-Year Profit Haul",
-      "summary": "BP Plc lifted the veil on one of the most closely guarded aspects of its business, revealing that its trading arm generated an average of $5 billion in yearly after-tax earnings over the past five years.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bp-trading-profits-average-5-billion-over-past-five-years",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T13:26:31+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "Direct Lending Stress Seen Growing as Fed Hikes Rates, ZCG Says",
-      "title_zh": "Direct Lending Stress Seen Growing as Fed Hikes Rates, ZCG Says",
-      "summary": "Stresses in US direct lending are set to build as Federal Reserve interest-rate hikes squeeze borrowers who in recent years were extended credit under loose terms, with the expectation that rates would fall instead, according to asset manager ZCG.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/direct-lending-stress-seen-growing-as-fed-hikes-rates-zcg-says",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T15:34:45+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "Wockhardt Plans April US Debut of New Antibiotic for Superbugs",
-      "title_zh": "Wockhardt Plans April US Debut of New Antibiotic for Superbugs",
-      "summary": "Wockhardt Ltd. plans to launch its novel antibiotic Zaynich in the US in April, betting that growing incidence of drug-resistant infections will drive growth for the Indian drugmaker over the coming years.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/wockhardt-plans-april-us-debut-of-new-antibiotic-for-superbugs",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T15:10:28+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "AstraZeneca Finds Obesity Niche With $11 Billion Rhythm Deal",
-      "title_zh": "AstraZeneca Finds Obesity Niche With $11 Billion Rhythm Deal",
-      "summary": "AstraZeneca Plc agreed to buy US biotech Rhythm Pharmaceuticals Inc. in an $11.2 billion deal that carves out a niche in treating some of the most uncommon forms of obesity.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T07:08:05+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "US Shale Turns to Deep Oil Drilling to Defend Energy Dominance",
-      "title_zh": "US Shale Turns to Deep Oil Drilling to Defend Energy Dominance",
-      "summary": "As top-tier drilling spots dwindle in Permian Basin, producers are venturing farther below the surface",
-      "url": "https://www.bloomberg.com/news/features/2026-12-15/us-shale-turns-to-deep-oil-drilling-to-defend-energy-dominance",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T11:00:10+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "BlackRock Sees EM Bonds Rebounding as Dollar Drag Fades",
-      "title_zh": "BlackRock Sees EM Bonds Rebounding as Dollar Drag Fades",
-      "summary": "BlackRock Inc., the world’s biggest asset manager, is positive on emerging-market bonds after a weak 2026, betting that flows will resume as the impact from a stronger dollar and higher US interest rates fades.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/blackrock-sees-em-bonds-rebounding-in-2027-as-dollar-drag-fades",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T13:17:47+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "USTR Greer on China Trade Truce, Canada and Mexico Talks",
-      "title_zh": "USTR Greer on China Trade Truce, Canada and Mexico Talks",
-      "summary": "US Trade Representative Jamieson Greer discusses trade goals with China and the prospect of extending a trade truce between the two nations. He also addresses trade relations with Canada and Mexico as he speaks with Annmarie Hordern on the sidelines of the G20 Summit in Miami. (Source: Bloomberg)",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-15/ustr-greer-on-china-trade-truce-canada-mexico-talks-video",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T14:36:24+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "Radiant World Founder Blames Glencore for ‘Unusual’ Document Trail",
-      "title_zh": "Radiant World Founder Blames Glencore for ‘Unusual’ Document Trail",
-      "summary": "Radiant World’s founder Pinkesh Nahar acknowledged the existence of contradictory sets of documents relating to its trades but denied any fraud and said the “unusual” documentation was created at Glencore Plc’s behest.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/radiant-world-founder-blames-glencore-for-unusual-document-trail",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T11:40:51+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "Europe Heads for Record Monthly LNG Imports as Demand Surges",
-      "title_zh": "Europe Heads for Record Monthly LNG Imports as Demand Surges",
-      "summary": "Europe’s imports of liquefied natural gas are set to hit a record this month, with an armada of tankers heading to the region following a surge in demand.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/europe-headed-for-record-monthly-lng-imports-as-demand-surges",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T13:40:36+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "Denmark’s Biggest Pension Fund Buys Local Stocks, Cuts US Assets",
-      "title_zh": "Denmark’s Biggest Pension Fund Buys Local Stocks, Cuts US Assets",
-      "summary": "Denmark’s largest pension fund has ramped up investments in local stocks, financing the purchases mainly by selling US equities as it seeks to capitalize on cheap valuations at home and reduce concentration risk.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/denmark-s-biggest-pension-fund-buys-local-stocks-cuts-us-assets",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-15T14:23:26+00:00"
-    },
-    {
-      "source": "Bloomberg",
-      "title_original": "Profit-Starved CLO Managers Experiment With New Deal Structures",
-      "title_zh": "Profit-Starved CLO Managers Experiment With New Deal Structures",
+      "title_original": "CLO Machine Gets Creative as Loans and Profits Grow Scarce",
+      "title_zh": "CLO Machine Gets Creative as Loans and Profits Grow Scarce",
       "summary": "Wall Street’s CLO machine is running short of raw material. With buyout loans increasingly scarce, managers are turning to private credit and experimental structures to keep the deals coming.",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/profit-starved-clo-managers-experiment-with-new-deal-structures",
       "image_url": null,
@@ -962,94 +812,354 @@
       "published_at": "2026-12-15T14:20:32+00:00"
     },
     {
-      "source": "FT",
-      "title_original": "Trump to meet Xi at G20 in Miami",
-      "title_zh": "Trump to meet Xi at G20 in Miami",
-      "summary": "Dinner will be the fourth meeting between the two presidents this year",
-      "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb00a8910-9a40-47c9-af8d-7bd15c066204.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "source": "Bloomberg",
+      "title_original": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs",
+      "title_zh": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs",
+      "summary": "BYD Co. warned about the potential impact of higher UK tariffs, as the government weighs extra levies on Chinese electric vehicles that have become commonplace on British roads.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/byd-warns-of-hit-from-higher-uk-tariffs-on-chinese-evs",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-15T13:19:15+00:00"
+      "published_at": "2026-12-16T09:47:40+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "US Futures Rise as Tech Leads Fresh Recovery Bid: Markets Wrap",
+      "title_zh": "US Futures Rise as Tech Leads Fresh Recovery Bid: Markets Wrap",
+      "summary": "Technology stocks drove US equity futures higher in the latest attempt to mount a recovery after strong early gains gave way to losses in each of the past two sessions.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-15T22:06:31+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
+      "title_zh": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
+      "summary": "Global stocks are on the cusp of erasing all their gains for the year as worries about the artificial intelligence trade and economic growth jolt financial markets from the US to Asia and Europe.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T04:19:45+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+      "title_zh": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+      "summary": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers, nearly two months after it outlined plans to boost crude flows through the Strait of Hormuz by returning blacklisted vessels to legitimate",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-talks-to-gulf-oil-states-on-ways-to-unlock-sanctioned-tankers",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T09:20:23+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
+      "title_zh": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
+      "summary": "Guggenheim Partners and insurance companies controlled by Mark Walter are no longer the subject of an investigation by US prosecutors, who had been probing their failure to disclose billions of dollars of inter-company loans.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T07:37:29+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "New Blocs, AI and Ukraine: G20 Highlights",
+      "title_zh": "New Blocs, AI and Ukraine: G20 Highlights",
+      "summary": "The G20 summit in Florida was meant to showcase President Donald Trump’s central role in global affairs.\n\nInstead, the US was often absent as world leaders met, struck deals and forged policy. Christina Ruffini explains the key takeaways from the two-day event. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/new-blocs-ai-and-ukraine-g20-highlights-video",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T08:36:39+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Strong Stocks Rebound Is No Green Light: Market Analysis",
+      "title_zh": "Strong Stocks Rebound Is No Green Light: Market Analysis",
+      "summary": "Anna Edwards, Valerie Tytel and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/strong-stocks-rebound-is-no-green-light-3-minutes-mliv-video",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T08:25:35+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
+      "title_zh": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
+      "summary": "Zara owner Inditex SA was set to overtake French luxury giant LVMH in market capitalization to be Europe’s most valuable fashion stock, as resilient demand for more affordable clothing contrasts with a slowdown in luxury spending.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T08:16:48+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
+      "title_zh": "Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
+      "summary": "Pimco President Christian Stracke discusses the outlook for bond yields and Federal Reserve policy. \"What's happening with the shape of the curve, what's happening with breakeven inflation rates, all speaks to the market believing that the Fed has credibility, will succeed in pulling inflation down,",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/pimco-bonds-signal-confidence-in-fed-s-inflation-fight-video",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T08:00:34+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
+      "title_zh": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
+      "summary": "Plus, Imperial Brands is reported to have rejected a takeover bid from rivals",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/pound-falls-after-uk-inflation-comes-in-cooler-than-forecast",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T07:56:50+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
+      "title_zh": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
+      "summary": "Copper rebounded from a one-year low as investors weighed supply disruptions to China and a rally in technology shares bolstered demand outlook for the metal used in power infrastructure and data centers.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T03:22:41+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Hedge Funds Bet on Deeper Slide in Aussie From 18-Month Low",
+      "title_zh": "Hedge Funds Bet on Deeper Slide in Aussie From 18-Month Low",
+      "summary": "Hedge funds are ramping up bearish bets on the Australian dollar as diverging central bank policy outlooks and a faltering artificial intelligence trade drive the currency to a 18-month low.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/hedge-funds-bet-on-deeper-slide-in-aussie-from-16-month-low",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T04:35:33+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Trump-Xi Talks Yield Little Progress on Trade & AI",
+      "title_zh": "Trump-Xi Talks Yield Little Progress on Trade & AI",
+      "summary": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/insight-with-haslinda-amin-12-16-26-video",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T07:05:21+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
+      "title_zh": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
+      "summary": "Taiwanese stocks staged a sharp rebound from an early selloff, with traders pointing to likely intervention by the island’s government-backed stabilization fund.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T05:34:55+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
+      "title_zh": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
+      "summary": "France’s beaten-down stocks and bonds are staging an end-of-year rally on speculation the country might be able to avert some of the scenarios that investors fear the most.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T07:00:00+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "FTSE 100 Live: Pound Hits 20-Month Low as Traders Trim BOE Hike Bets",
+      "title_zh": "FTSE 100 Live: Pound Hits 20-Month Low as Traders Trim BOE Hike Bets",
+      "summary": "",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-16/ftse-100-live-updates-inflation-cpi-data-ai-stocks-pound-bonds-nvidia-g20-bitcoin-what-s-moving-uk-markets-right-now-markets-today",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T06:48:18+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "DP World's Potential Stake Sale in London Terminal",
+      "title_zh": "DP World's Potential Stake Sale in London Terminal",
+      "summary": "Dubai’s DP World is evaluating a range of options including potentially selling a minority stake in its London Gateway terminal to fund the spending required to transform it into the UK’s largest container port. Bloomberg News' Omar El Chmouri discusses with Abeer Abu Omar on Horizons Middle East & ",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/dp-world-s-potential-stake-sale-in-london-terminal-video",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T06:21:16+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
+      "title_zh": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
+      "summary": "President Vladimir Putin has told advisers he’s confident that Russian forces will capture the rest of the Donbas region by June, according to people familiar with his thinking. Bloomberg’s Michael Heath has more. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/putin-sees-donbas-capture-by-june-sources-say-video",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-16T05:54:39+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Trump-Xi bonhomie conceals deep US-China tensions",
-      "title_zh": "Trump-Xi bonhomie conceals deep US-China tensions",
-      "summary": "Historic four meetings in 12 months produce plenty of pomp but little substance",
-      "url": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fca40addd-25b4-41b8-a806-d2730d44db57.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "‘The pure Trump show’: US rebuffs  Ukraine in fractious G20 summit",
+      "title_zh": "‘The pure Trump show’: US rebuffs  Ukraine in fractious G20 summit",
+      "summary": "Washington’s allies left fuming as president attacks Volodymyr Zelenskyy and American officials embrace Russia’s foreign minister",
+      "url": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff6d66133-75ae-4844-abc2-e22c8aa16fac.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-15T16:04:23+00:00"
+      "published_at": "2026-12-16T03:31:32+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Winning streak for US banks fades as threats to lenders’ profits mount",
-      "title_zh": "Winning streak for US banks fades as threats to lenders’ profits mount",
-      "summary": "KBW Bank Index slides 22% since August peak as fears rise over higher interest rates and cyber risks",
-      "url": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F598b6ad0-6a8d-4152-97ff-f0aa5d5b7fe3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "China says Trump and Xi agreed to ‘co-operate’ on chips",
+      "title_zh": "China says Trump and Xi agreed to ‘co-operate’ on chips",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says",
+      "url": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fad43054a-e689-4f36-906b-e0484f6993b5.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-15T11:00:07+00:00"
+      "published_at": "2026-12-16T07:12:40+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Whoever masters AI phobia will succeed Trump",
-      "title_zh": "Whoever masters AI phobia will succeed Trump",
-      "summary": "No one in US politics has yet found a vocabulary to channel the public’s anxieties about the technology",
-      "url": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F66959639-160d-459c-a8c4-7f2ddf420903.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Xi and Takaichi’s 90-second chat is longest encounter in a year",
+      "title_zh": "Xi and Takaichi’s 90-second chat is longest encounter in a year",
+      "summary": "A 90-second encounter on the G20 sidelines was the leaders’ longest since a row erupted last year",
+      "url": "https://www.ft.com/content/331546c7-c924-4aed-a231-062578d433e4?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fafbad4f2-9484-4ba4-8db3-32e24b6cc874.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-15T12:03:27+00:00"
+      "published_at": "2026-12-16T04:21:44+00:00"
     },
     {
       "source": "FT",
-      "title_original": "The case of the time-travelling CVs",
-      "title_zh": "The case of the time-travelling CVs",
-      "summary": "We are all trying to market ourselves to a world that keeps shifting beneath our feet",
-      "url": "https://www.ft.com/content/fa2f3a8b-f163-450c-8f5e-8eadc8d00521?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F05971104-ab66-4fcf-b8dd-b56da4e7c031.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "The battle to end Eurostar’s monopoly",
+      "title_zh": "The battle to end Eurostar’s monopoly",
+      "summary": "New entrants promise more routes and better services. But the incumbent is digging in",
+      "url": "https://www.ft.com/content/513c8b39-6c0e-442c-a5d4-6e01cd4d4078?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe70ef6aa-7b08-43d9-98e7-34051b335b32.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-15T05:00:28+00:00"
+      "published_at": "2026-12-16T05:00:06+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Dubai investment group failures leave thousands chasing their savings",
-      "title_zh": "Dubai investment group failures leave thousands chasing their savings",
-      "summary": "Halted payouts from firms that promised extraordinary returns undermine emirate’s emergence as a wealth hub",
-      "url": "https://www.ft.com/content/9ecaf4ca-432a-4f4b-8de2-4b258274cc6e?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5746a9f5-df9d-41d7-86d1-86cc659c5a7d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "What should Europe do about China?",
+      "title_zh": "What should Europe do about China?",
+      "summary": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
+      "url": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc19d3843-35e5-4d7e-bee2-0ce77f669ce0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-15T05:00:09+00:00"
+      "published_at": "2026-12-16T05:00:25+00:00"
     },
     {
       "source": "FT",
-      "title_original": "BP shrinks oil output in CEO’s strategy overhaul",
-      "title_zh": "BP shrinks oil output in CEO’s strategy overhaul",
-      "summary": "Meg O’Neill unveils ‘lasting’ performance plan at capital markets day in New York",
-      "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffd8e9e42-d02c-4fc2-8400-d15fde96d9e6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Bootleggers sell access to Anthropic’s Claude in China",
+      "title_zh": "Bootleggers sell access to Anthropic’s Claude in China",
+      "summary": "AI group bans the use of its models in the country to prevent exploitation of its capabilities, but a new workaround has been identified",
+      "url": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F901f2297-2a24-4d8b-8154-44c6544cc179.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-15T13:38:04+00:00"
+      "published_at": "2026-12-16T05:00:06+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
-      "title_zh": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
-      "summary": "Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy",
-      "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F75500a1c-269c-4638-87e8-b2220049362f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Nvidia stock halves from October’s record high",
+      "title_zh": "Nvidia stock halves from October’s record high",
+      "summary": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
+      "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8c5a720c-c9c3-4942-aabf-97f785b1c744.png?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-15T05:00:17+00:00"
+      "published_at": "2026-12-16T09:16:00+00:00"
     },
     {
       "source": "FT",
-      "title_original": "State Street explores deals for UBS businesses",
-      "title_zh": "State Street explores deals for UBS businesses",
-      "summary": "US lender weighs making approach as Swiss bank considers options to reduce its exposure to tougher capital rules",
-      "url": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F088c5a57-9a85-492a-a77a-714609e22b5c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+      "title_zh": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+      "summary": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs",
+      "url": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8c90e799-2e5f-418f-968c-c4570b4e06c6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-15T05:00:18+00:00"
+      "published_at": "2026-12-16T05:00:14+00:00"
+    },
+    {
+      "source": "FT",
+      "title_original": "Far-right German regional premier moves to dismantle public broadcasters",
+      "title_zh": "Far-right German regional premier moves to dismantle public broadcasters",
+      "summary": "AfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’",
+      "url": "https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdb423369-ab8f-4467-976a-18704133da8d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "category": "其他",
+      "published_at": "2026-12-16T05:00:25+00:00"
+    },
+    {
+      "source": "FT",
+      "title_original": "UN readies caretaker secretary-general after election deadlock",
+      "title_zh": "UN readies caretaker secretary-general after election deadlock",
+      "summary": "Global organisation could have a stopgap leader for the first time since the 1960s",
+      "url": "https://www.ft.com/content/70246e0d-d604-4bed-be41-e77c4bc28509?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe3c1e024-65ee-4ebf-9311-df2aef14db30.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "category": "其他",
+      "published_at": "2026-12-15T21:00:50+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "Hyundai’s next Kona could bring back the electric version after all",
+      "title_zh": "Hyundai’s next Kona could bring back the electric version after all",
+      "summary": "Hyundai is skipping the typical mid-cycle refresh and giving the Kona a complete overhaul, with a tougher, more SUV-like design and major tech upgrade inside.\n\n\n\n more…",
+      "url": "https://electrek.co/2026/12/15/hyundais-next-kona-electric/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/07/Hyundai-new-Kona-leaks.jpeg?quality=82&#038;strip=all&#038;w=1400",
+      "category": "其他",
+      "published_at": "2026-12-15T22:09:00+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "Rivian’s R2 just got $6,000 cheaper – and more range",
+      "title_zh": "Rivian’s R2 just got $6,000 cheaper – and more range",
+      "summary": "Rivian started inviting reservation holders to order the $51,990 R2 Premium today. And here’s a nice perk of opting for the cheaper of the two R2s – you can drive farther on a charge.\n\n\n\n more…",
+      "url": "https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/R2-Premium-Exterior1.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "category": "其他",
+      "published_at": "2026-12-15T21:25:56+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "Mercedes-AMG’s new electric SUV is anything but your typical family hauler [Images]",
+      "title_zh": "Mercedes-AMG’s new electric SUV is anything but your typical family hauler [Images]",
+      "summary": "The new electric Mercedes-AMG GLC 53 packs up to 671 hp, rockets to 60 mph in 3.3 seconds, and even mimics the sound and feel of a six-cylinder AMG.\n\n\n\n more…",
+      "url": "https://electrek.co/2026/12/15/mercedes-amgs-new-electric-suv-images/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Mercedes-AMG-GLC-53-electric-rear.jpeg?quality=82&#038;strip=all&#038;w=1400",
+      "category": "其他",
+      "published_at": "2026-12-15T21:02:40+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "This adorable new $16k electric mini pickup truck is actually street legal",
+      "title_zh": "This adorable new $16k electric mini pickup truck is actually street legal",
+      "summary": "The team behind the most adorable electric microcar in the world, the Microlino, is back with another can’t-miss tiny EV. This time though, they’re focused squarely on utility. Meet the Microverdi – the smallest electric truck and SUV you’ve ever seen!\n\n\n\n more…",
+      "url": "https://electrek.co/2026/12/15/this-adorable-new-16k-electric-mini-pickup-truck-is-actually-street-legal/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/microverdi-mini-truck-header-1-1.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "category": "其他",
+      "published_at": "2026-12-15T19:49:57+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "BMW’s new i3 Touring leaks in a patent filing",
+      "title_zh": "BMW’s new i3 Touring leaks in a patent filing",
+      "summary": "Looking for your next luxury wagon? BMW is preparing to launch the i3 Touring, the wagon version of the new i3. BMW’s new patent filing reveals a good look at what’s coming.\n\n\n\n more…",
+      "url": "https://electrek.co/2026/12/15/bmws-new-i3-touring-leaks-patent-filing/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-i3-Touring-patent-design.jpg?quality=82&#038;strip=all&#038;w=1290",
+      "category": "其他",
+      "published_at": "2026-12-15T19:06:26+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more",
+      "title_zh": "Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more",
+      "summary": "Leading today’s group is the newly launched Anker SOLIX Christmas Sale with exclusive deals, like the restocked 5kWh S5000 Portable Power Station down at $2,660, while other deals start from $530. Right behind that is Segway’s MUXI and MUXI Pro Smart Cargo e-bikes at lows from $1,500, as well as the",
+      "url": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Anker-SOLIX-Segway-EcoFlow-Worx-EGO-GDs-FI.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "category": "其他",
+      "published_at": "2026-12-15T19:00:00+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
+      "title_zh": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
+      "summary": "BYD’s Denza Z9 GT has been China’s most popular NEV luxury GT for seven months straight, and is now rolling out in major auto markets like Europe, the UK, India, and most recently, Australia, where it’s already looking like a hit.\n\n\n\n more…",
+      "url": "https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/10/BYD-Denza-Z9-GT-update-2027.jpeg?quality=82&#038;strip=all&#038;w=1400",
+      "category": "其他",
+      "published_at": "2026-12-15T17:28:30+00:00"
     },
     {
       "source": "Electrek",
@@ -1180,76 +1290,6 @@
       "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Sunrise-Wind-Orsted.jpg?quality=82&#038;strip=all&#038;w=1200",
       "category": "其他",
       "published_at": "2026-12-14T22:39:27+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Kia’s first hydrogen-powered EV spotted, and it’s a Carnival [Images]",
-      "title_zh": "Kia’s first hydrogen-powered EV spotted, and it’s a Carnival [Images]",
-      "summary": "Kia is preparing to launch its first hydrogen fuel-cell electric vehicle based on its Carnival minivan. Ahead of its debut, the Kia Carnival Hydrogen was spotted for the first time in public on a car carrier.\n\n\n\n more…",
-      "url": "https://electrek.co/2026/12/14/kias-first-hydrogen-powered-ev-carnival-images/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Kia-Carnival-Hydrogen.jpeg?quality=82&#038;strip=all&#038;w=1400",
-      "category": "其他",
-      "published_at": "2026-12-14T22:08:07+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "The next Lexus LFA may not be 100% electric after all",
-      "title_zh": "The next Lexus LFA may not be 100% electric after all",
-      "summary": "Despite the fake V-8 engine noises, the next-generation Lexus LFA was expected to be 100% battery electric. Those plans have apparently changed.\n\n\n\n more…",
-      "url": "https://electrek.co/2026/12/14/next-lexus-lfa-not-100-electric-after-all/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/07/Lexus-LFA-EV-supercar-debut.jpeg?quality=82&#038;strip=all&#038;w=1400",
-      "category": "其他",
-      "published_at": "2026-12-14T20:36:39+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Monarc e-bike lows $679 off, EcoFlow power station flash sale $1,183 off, Baseus 3K solar tracking cam $70 off, more",
-      "title_zh": "Monarc e-bike lows $679 off, EcoFlow power station flash sale $1,183 off, Baseus 3K solar tracking cam $70 off, more",
-      "summary": "Headlining this week’s Monday Green Deals is the Monarc Tracer and Marker smart e-bikes with up to $679 savings at lows from $1,299 – and there are only three days left to get them delivered before Christmas! We also have EcoFlow’s latest flash sale lineup with up to $1,183 holiday savings on three ",
-      "url": "https://electrek.co/2026/12/14/monarc-e-bikes-holidays-ecoflow-flash-sale-power-station-baseus-3k-solar-tracking-cam-more/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Monarc-EcoFlow-Baseus-Aiper-GDs-FI.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "category": "其他",
-      "published_at": "2026-12-14T19:00:00+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Lucid (LCID) recalls nearly 28,000 Air EVs, and a software update won’t fix this one",
-      "title_zh": "Lucid (LCID) recalls nearly 28,000 Air EVs, and a software update won’t fix this one",
-      "summary": "Lucid Motors (LCID) issued a recall affecting nearly 28,000 Air sedans due to a potentially faulty front passenger airbag, but this one will require a visit to a service center.\n\n\n\n more…",
-      "url": "https://electrek.co/2026/12/14/lucid-lcid-recalls-nearly-28000-air-evs-software-update-wont-fix-this-one/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Lucid-Air-EV-recall-airbag.jpeg?quality=82&#038;strip=all&#038;w=1400",
-      "category": "其他",
-      "published_at": "2026-12-14T18:58:58+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Energy Dept has forced WA to pay $43m to keep a nonworking coal plant open",
-      "title_zh": "Energy Dept has forced WA to pay $43m to keep a nonworking coal plant open",
-      "summary": "The Department of Energy has issued a fifth illegal “emergency” order forcing Centralia coal plant in Washington to remain open, nearly a year after its planned retirement. The orders have cost ratepayers at least $43 million and counting, causing electricity prices to increase amid a global energy ",
-      "url": "https://electrek.co/2026/12/14/energy-dept-again-forces-was-last-coal-plant-open-costing-43m-for-nothing/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2021/08/Johnsonville-TN-coal-plant-demolition.jpg?quality=82&#038;strip=all&#038;w=1200",
-      "category": "其他",
-      "published_at": "2026-12-14T18:53:46+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Faraday Future calls it quits on EVs after $4 billion, tries to sell car business",
-      "title_zh": "Faraday Future calls it quits on EVs after $4 billion, tries to sell car business",
-      "summary": "Faraday Future is getting out of the car business. The company announced Sunday night that it’s putting its entire automotive business and related assets up for sale and exiting EV manufacturing, after 12 years and what it calls “nearly $4 billion” in investment.\n\n\n\nAll that money got fewer than 20 ",
-      "url": "https://electrek.co/2026/12/14/faraday-future-exits-ev-manufacturing-sells-car-business/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2023/08/Faraday-FF91-2.0-Futurist-Alliance-3.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "category": "其他",
-      "published_at": "2026-12-14T17:52:26+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "BMW’s smallest electric SUV looks like it’s getting rid of this one controversial feature",
-      "title_zh": "BMW’s smallest electric SUV looks like it’s getting rid of this one controversial feature",
-      "summary": "The second-generation BMW iX1 is a smaller, more affordable sibling to the new iX3, but it appears to be ditching this one controversial design feature.\n\n\n\n more…",
-      "url": "https://electrek.co/2026/12/14/bmws-smallest-ev-suv-getting-rid-of-feature/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-new-iX1-SUV.jpeg?quality=82&#038;strip=all&#038;w=1400",
-      "category": "其他",
-      "published_at": "2026-12-14T17:43:43+00:00"
     }
   ]
 }
