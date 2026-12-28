@@ -1,10 +1,90 @@
 {
-  "updated_at": "2026-12-27T02:06:39.319236+00:00",
+  "updated_at": "2026-12-28T02:30:50.660462+00:00",
   "articles": [
     {
       "source": "BBC中文",
-      "title_original": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
-      "title_zh": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
+      "title_original": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+      "title_zh": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+      "summary": "有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。",
+      "url": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/906a/live/6b9d7b40-01c3-11f2-b462-6bbda1ac84cb.jpg",
+      "category": "其他",
+      "published_at": "2026-12-28T00:24:43+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "2026中國年終回顧：高層反腐、習特會晤、經濟與就業",
+      "title_zh": "2026中國年終回顧：高層反腐、習特會晤、經濟與就業",
+      "summary": "2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗。回顧中國這一年的重大事件，梳理政治、經濟與社會的關鍵變化。",
+      "url": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e59/live/dbc10ef0-fe99-11f1-a986-a1980be45793.jpg",
+      "category": "其他",
+      "published_at": "2026-12-28T00:24:56+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
+      "title_zh": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
+      "summary": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
+      "url": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
+      "category": "其他",
+      "published_at": "2026-12-27T02:05:49+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
+      "title_zh": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
+      "summary": "在日本別府市的鐵輪地區，過去的旅客會在當地住上數星期，浸泡溫泉，並利用地熱蒸氣烹煮食物。如今，當地旅館經營者正嘗試調整這項傳統，讓它融入現代生活。",
+      "url": "https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/697d/live/c69abaf0-008b-11f2-83aa-1be806eb3ef7.jpg",
+      "category": "其他",
+      "published_at": "2026-12-27T06:15:03+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人",
+      "title_zh": "Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人",
+      "summary": "使用人工智能進行塔羅牌占卜，是否已過於偏離這項活動所依循的傳統，甚至構成對傳統的不敬？",
+      "url": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6974/live/aa0de720-f886-11f1-9640-53a78e398cb4.jpg",
+      "category": "其他",
+      "published_at": "2026-12-28T00:25:21+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
+      "title_zh": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
+      "summary": "中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。",
+      "url": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg",
+      "category": "其他",
+      "published_at": "2026-12-25T10:08:52+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
+      "title_zh": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
+      "summary": "韓劇和《黑白大廚》等節目讓韓國料理風靡全球，但在本土，因食材成本上漲、員工青黃不接、疫情後外賣文化、預製菜盛行等因素，傳統韓式餐廳愈來愈難以生存。",
+      "url": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+      "category": "其他",
+      "published_at": "2026-12-27T03:19:38+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈",
+      "title_zh": "芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈",
+      "summary": "芬蘭國防部長表示，會嚴肅看待這宗「涉嫌侵犯領土的事件」，並已展開調查。",
+      "url": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+      "category": "其他",
+      "published_at": "2026-12-27T02:33:03+00:00"
+    },
+    {
+      "source": "BBC中文",
+      "title_original": "從企鵝到昆蟲：認識2026年前不為人知的物種",
+      "title_zh": "從企鵝到昆蟲：認識2026年前不為人知的物種",
       "summary": "每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？",
       "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/079d/live/afeaca20-fee2-11f1-83aa-1be806eb3ef7.jpg",
@@ -23,16 +103,6 @@
     },
     {
       "source": "BBC中文",
-      "title_original": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
-      "title_zh": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
-      "summary": "特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。",
-      "url": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-      "category": "其他",
-      "published_at": "2026-12-26T05:51:10+00:00"
-    },
-    {
-      "source": "BBC中文",
       "title_original": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
       "title_zh": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
       "summary": "學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。",
@@ -40,26 +110,6 @@
       "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg",
       "category": "其他",
       "published_at": "2026-12-25T07:43:37+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
-      "title_zh": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
-      "summary": "今年的傳統聖誕文告在英王私宅錄製，更添個人色彩。",
-      "url": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f79/live/46f7a550-0082-11f2-83aa-1be806eb3ef7.jpg",
-      "category": "其他",
-      "published_at": "2026-12-25T17:09:33+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
-      "title_zh": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
-      "summary": "中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。",
-      "url": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg",
-      "category": "其他",
-      "published_at": "2026-12-25T10:08:52+00:00"
     },
     {
       "source": "BBC中文",
@@ -73,16 +123,6 @@
     },
     {
       "source": "BBC中文",
-      "title_original": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
-      "title_zh": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
-      "summary": "烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。",
-      "url": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-      "category": "其他",
-      "published_at": "2026-12-25T12:39:59+00:00"
-    },
-    {
-      "source": "BBC中文",
       "title_original": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
       "title_zh": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
       "summary": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。",
@@ -90,46 +130,6 @@
       "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg",
       "category": "其他",
       "published_at": "2026-12-25T02:51:25+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
-      "title_zh": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
-      "summary": "英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。",
-      "url": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/31c2/live/d5cd15b0-0039-11f2-9235-edd8aa5f59ac.jpg",
-      "category": "其他",
-      "published_at": "2026-12-25T08:26:49+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "荷蘭法院宣布禁售Meta智慧眼鏡",
-      "title_zh": "荷蘭法院宣布禁售Meta智慧眼鏡",
-      "summary": "Meta公司表示將提起上訴，稱該決定是基於對其產品和隱私保護措施的「錯誤評估」。",
-      "url": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-      "category": "其他",
-      "published_at": "2026-12-25T09:56:28+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "格魯吉亞頒令禁止代孕 一對中國夫婦設法帶胚胎逃難",
-      "title_zh": "格魯吉亞頒令禁止代孕 一對中國夫婦設法帶胚胎逃難",
-      "summary": "自12月初起，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。",
-      "url": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg",
-      "category": "其他",
-      "published_at": "2026-12-25T00:27:51+00:00"
-    },
-    {
-      "source": "BBC中文",
-      "title_original": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
-      "title_zh": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
-      "summary": "這些恆星猶如色彩繽紛、閃閃發光的裝飾品，錢德拉天文台觀測到它們透過氣體和塵埃雲發出光芒。",
-      "url": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
-      "category": "其他",
-      "published_at": "2026-12-25T00:22:44+00:00"
     },
     {
       "source": "BBC中文",
@@ -143,13 +143,23 @@
     },
     {
       "source": "BBC中文",
-      "title_original": "美中同意貿易休戰期再延六個月",
-      "title_zh": "美中同意貿易休戰期再延六個月",
-      "summary": "美國與中國同意延長貿易休戰半年至明年7月，暫避關稅升級。白宮同時權衡國會晶片出口限制法案。中國揚言反制美國國會最新晶片禁令",
-      "url": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/trad?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+      "title_original": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
+      "title_zh": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
+      "summary": "特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。",
+      "url": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
       "category": "其他",
-      "published_at": "2026-12-24T03:45:14+00:00"
+      "published_at": "2026-12-26T05:51:10+00:00"
+    },
+    {
+      "source": "自由亚洲",
+      "title_original": "中共二十一大前夕　政治局单列习近平党建思想",
+      "title_zh": "中共二十一大前夕　政治局单列习近平党建思想",
+      "summary": "中共二十一大召开前夕，中共中央政治局本周四、周五（12月24日至25日）举行民主生活会。与过去两年不同的是，新华社此次会议通稿开篇单独列出习近平党建思想。总书记习近平还要求领导干部强化政治忠诚，并强调增强中央政治局的向心力。新华社本周五报道，政治局委员在会上逐一进行自我检视、党性分析，开展批评和自我批评。习近平对每位政治局委员的发言逐一点评，分别提出要求。中国党史学者邢先生本周日接受本台采访时表示，习近平通过强化党建思想，进一步巩固其在党内的个人权威。他认为，这种做法正在模糊政党与领导人个人之间的界限：“刚刚结束的中共政治局会议，以党建学习的名义，加强习近平党建思想的灌输，当然是习进一步巩固其",
+      "url": "https://rfa.org/mandarin/zhengzhi/2026/12/27/cpc-central-political-bureau-xi-jinping-thought-party-building-thought-constitution-of-the-communist-party-of-china/",
+      "image_url": "https://www.rfa.org/resizer/v2/RURIZVRMMNEX7PJR3TGDRRTACU.png?auth=93a6b36b7015534d6138f7a994c12b2c6911a8f301daed899cb94359e6b60d79&smart=true&width=1500",
+      "category": "其他",
+      "published_at": "2026-12-27T05:15:15+00:00"
     },
     {
       "source": "自由亚洲",
@@ -165,7 +175,7 @@
       "source": "自由亚洲",
       "title_original": "中国年末“欠薪维权”频发 官媒称“经济寒冬论”是流感病毒",
       "title_zh": "中国年末“欠薪维权”频发 官媒称“经济寒冬论”是流感病毒",
-      "summary": "年末原本应是圣诞节与新年气氛浓厚的时节，但今年的中国似乎没有这个余裕。根据X平台账号“李老师不是你老师”近日发布的贴文可看到，光是12月该平台转发的“欠薪维权”事件就超过十起，工资拖欠时常从数月到数年不等，让网民哀号：“临聘的是机器人不用吃饭、不用生活吗？”欠薪等现象也让中国互联网上流传“经济寒冬论”，认为中国前景一片黯淡；然而，官媒24日发文驳斥这种说法，称这个论调是蓄意渲染悲情，是“流感病毒”。对此，上海郑先生接受本台访问时直白表示：“我相信我眼睛看到的！” 郑先生称，不但退休金福利冻结、夏季与年末的补贴也全暂停，编制内劳工薪水被拖欠都是不争事实，甚至以往热闹的商业街也都变得冷清，“最热闹",
+      "summary": "年末原本应是圣诞节与新年气氛浓厚的时节，但今年的中国似乎没有这个余裕。根据X平台账号“李老师不是你老师”近日发布的贴文可看到，光是12月该平台转发的“欠薪维权”事件就超过十起，工资拖欠时常从数月到数年不等，让网民哀号：“临聘的是机器人不用吃饭、不用生活吗？”欠薪等现象也让中国互联网上流传“经济寒冬论”，认为中国前景一片黯淡；然而，官媒24日发文驳斥这种说法，称这个论调是蓄意渲染悲情，是“流感病毒”。对此，上海郑先生接受本台访问时直白表示：“我相信我眼睛看到的！” 郑先生称，不但退休金福利冻结、夏季与年末的补贴也全暂停，编制内劳工薪水被拖欠都是不争事实，“最热闹的南京路，现在商店营业员比顾客多，",
       "url": "https://rfa.org/mandarin/yataibaodao/2026/12/26/china-economic-downturn/",
       "image_url": "https://www.rfa.org/resizer/v2/DFVBENRNWNEURIF2BYGSAYMERI.png?auth=2ad2000a0d94e90c4b1a456acd29a674211ab55ea0ecb0448df7aded82d7abfb&smart=true&width=1500",
       "category": "其他",
@@ -182,54 +192,24 @@
       "published_at": "2026-12-25T06:28:52+00:00"
     },
     {
-      "source": "自由亚洲",
-      "title_original": "（独家） 中国国防科技大学遭美列管12年  本月仍採購英伟达管制產品",
-      "title_zh": "（独家） 中国国防科技大学遭美列管12年  本月仍採購英伟达管制產品",
-      "summary": "日前多家中国科研机构、大学遭不同媒体揭露采购了含有英伟达先進芯片的產品。自由亚洲电台进一步查阅公开采购记录，發現中国人民解放军国防科技大学11月首次招标搭载英伟达RTX 4090显卡的工作站，之后由中瑞博信项目管理集团有限公司，以人民币4万8000元获列为“预成交供应商”。国防科技大学被美国列入出口管制实体清单近12年，本台追查发现除了国防科技大学，还有更多同样被美国列管的中国军事科研机构，仍在公开征购受管制的英伟达产品。国防科技大学公告采购高階芯片產品黄仁勋及英伟达事件曝光后，自由亚洲电台11月12日查阅中国政府采购资料，发现已被美国列入出口管制实体清单的济南超算中心，今年仍公开采购英伟达设",
-      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/24/nudt-nvdia-rtx4090/",
-      "image_url": "https://www.rfa.org/resizer/v2/472K6ZT45ZEFTJO64FODT5VXQE.png?auth=498d8dfce375274e3d233e00947805d2effa15fcfeeb95972b110c77443e560e&smart=true&width=1500",
+      "source": "The Verge",
+      "title_original": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "title_zh": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "summary": "\n\n\n\t\n\tThe Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed. | Photo: Cameron Faulkner / The Verge\t\n\nThe Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-th",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
       "category": "其他",
-      "published_at": "2026-12-24T19:02:44+00:00"
+      "published_at": "2026-12-27T14:00:00+00:00"
     },
     {
-      "source": "自由亚洲",
-      "title_original": "中国各地圣诞树频遭撤除　学者：打压宗教",
-      "title_zh": "中国各地圣诞树频遭撤除　学者：打压宗教",
-      "summary": "圣诞节前夕，中国各地发生圣诞树被火速拆除、圣诞装饰遭撤除的情况。许多商家与学校近日也纷纷贴出公告，表示将会遵守官方限制，不在圣诞节期间设置、悬挂圣诞节等有关“西方节日”元素的装饰。淡江大学中国大陆研究中心副主任洪耀南指出，封禁“洋节”、“洋文化”，表面上是為“弘扬中华文化”，但北京真正在意的是基督教组织与其信仰权威。圣诞节前夕巨大银色“水晶树”被连夜拆除根据“李老师不是你老师”X帐号发布的视频与贴文，重庆观音桥北城天街巨型圣诞树被连夜拆除，耸立在商场外的巨大银色“水晶树”，一夜之间在数辆吊车驶入以及工人赶工下，很快就被夷为平地。官方声明指出，拆除原因为“部分装置出现设备损耗与故障”。对此有网民",
-      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/24/china-ban-christmas-tree/",
-      "image_url": "https://www.rfa.org/resizer/v2/OKLUNOLUOZELRI552V6ROQ4UFI.jpg?auth=0e9e4c87b2cc8f969dd42a94fcc1b303b318d69550510d4c04d36764fe297b4e&smart=true&width=1500",
+      "source": "The Verge",
+      "title_original": "How China’s EVs became an existential threat to the US",
+      "title_zh": "How China’s EVs became an existential threat to the US",
+      "summary": "\n\n\n\t\n\tA BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China. | Photo: VCG via Getty Images\t\n\nFew people have watched the global auto industry transform from as close range as Michael Dunne. \nThe",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "其他",
-      "published_at": "2026-12-24T10:46:51+00:00"
-    },
-    {
-      "source": "自由亚洲",
-      "title_original": "从地下到流媒体：中国独立电影另探生路",
-      "title_zh": "从地下到流媒体：中国独立电影另探生路",
-      "summary": "一台笔记本电脑外接屏幕，肖博搭起行动“放映室”。从国际影展到文化市集，他滔滔不绝地介绍着自己一手催生的华语独立电影流媒体——CathayPlay.com，一部部独立影像里的人与生活，打开了不同的视角。内蒙古独立纪录片导演顾桃的《犴达罕》，让人停下脚步紧盯屏幕。他镜头下的鄂温克族猎人走在苍茫雪地、怅然呐喊：“一个民族失去了自己的文化，就等于失去了一切。”当地人称驼鹿为“犴达罕”，他的作品与中国边境深刻连结，投射文化消逝的社会现实。这部片斩获香港国际电影节纪录片竞赛评审团奖，却未在中国电影院正式公映。顾桃执导的《犴达罕》折射出当代中国少数民族的生存状态。(《犴达罕》剧照)顾桃用执着的口吻说，“我拍",
-      "url": "https://rfa.org/mandarin/ytbdzhuantixilie/2026/12/24/indie-film-cinema-china-ban-cathayplay/",
-      "image_url": "https://www.rfa.org/resizer/v2/JKITMPLJFNCQTGURDFFVQZUOMM.jpeg?auth=747cf6ee056940a9fd4ca1cc1135bd57f1fe35368780490168a172cdc7acd632&smart=true&width=1500",
-      "category": "其他",
-      "published_at": "2026-12-24T08:19:41+00:00"
-    },
-    {
-      "source": "自由亚洲",
-      "title_original": "美中贸易休战延至2027年7月",
-      "title_zh": "美中贸易休战延至2027年7月",
-      "summary": "美国财政部长斯科特·贝森特（Scott Bessent）12月23日在社交媒体平台X上宣布，美国与中国已同意将根据《釜山协议》（Busan Agreement）达成的贸易休战协议延长六个月，将原定于2027年1月10日到期的期限，延至2027年7月10日。贝森特与美国贸易代表贾米森·格里尔（Jamieson Greer）的联合声明指出，得益于特朗普总统的领导，包括他与中国国家主席习近平进行的四次具有历史意义的会晤，美中关系已达到历史上最强劲的水平。特朗普总统与习近平主席正本着相互尊重的原则，应对不断变化的局势。两国关系日益体现互惠性，这有助于美国繁荣。声明指出，在此基础上，美国与中国同意将《釜",
-      "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/24/us-china-extend-trade-truce/",
-      "image_url": "https://www.rfa.org/resizer/v2/JI2UBVYGC5EYXIO25VN7G6H5D4.jpg?auth=0bddc3fa5c34b7f186dadbfdd5889ed62fdf06dd8b8bc1c905ddbc7be2d37b3c&smart=true&width=1500",
-      "category": "其他",
-      "published_at": "2026-12-24T07:10:59+00:00"
-    },
-    {
-      "source": "自由亚洲",
-      "title_original": "（独家） 709律师周世锋疑因协助教会  遭警方带走",
-      "title_zh": "（独家） 709律师周世锋疑因协助教会  遭警方带走",
-      "summary": "平安夜前夕，原北京锋锐律师事务所主任、709案律师周世锋本周三（23日）再次被警方带走超过一天。现居美国的周世锋之女周怡然对自由亚洲电台表示，她听说父亲此次被带走，可能与准备帮助一家教会有关。周世锋被警方带走的消息，由北京资深媒体人高瑜于周三（23日）晚在社交平台X发文披露。她写道，听说周世锋当天上午8时被警察带走，家中留下两名警察。高瑜说，截至周三晚间，仍没有周世锋的消息。直到北京时间周四（24日）中午12时，周怡然向记者证实，周世锋已于上午11时获释回家。女儿称父亲可能因帮助教会被带走正在美国念书的周怡然本周四接受本台采访时表示，她从黄晓明（音）处获悉父亲被带走的消息。她说：“我是黄晓明叔",
-      "url": "https://rfa.org/mandarin/zhengzhi/renquan/2026/12/24/china-709lawyer-zhoushifeng-christmas-zion-church/",
-      "image_url": "https://www.rfa.org/resizer/v2/VXZAKTO7P5AKNEXS4XNXU2RCOM.jpg?auth=1d7d3036d2f7f56ff0efe9637d782d58744ad109daa06d6c1427d39caff8a4e4&smart=true&width=1500",
-      "category": "其他",
-      "published_at": "2026-12-24T02:49:15+00:00"
+      "published_at": "2026-12-27T12:00:00+00:00"
     },
     {
       "source": "The Verge",
@@ -282,54 +262,84 @@
       "published_at": "2026-12-25T12:00:00+00:00"
     },
     {
-      "source": "The Verge",
-      "title_original": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "title_zh": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "\n\n\n\t\n\t\t\n\nRabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "Wired",
+      "title_original": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+      "title_zh": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+      "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+      "image_url": "https://media.wired.com/photos/6b2b2efde770098e1b804ab4/master/pass/Review--XGody-Gimbal-N8-Projector.jpg",
       "category": "其他",
-      "published_at": "2026-12-24T18:00:00+00:00"
+      "published_at": "2026-12-27T12:00:00+00:00"
     },
     {
-      "source": "The Verge",
-      "title_original": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "title_zh": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "summary": "\n\n\n\t\n\t\t\n\nIf your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching it",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "Wired",
+      "title_original": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "title_zh": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "image_url": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/master/pass/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg",
       "category": "其他",
-      "published_at": "2026-12-24T15:30:00+00:00"
+      "published_at": "2026-12-27T11:30:00+00:00"
     },
     {
-      "source": "The Verge",
-      "title_original": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "title_zh": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "\n\n\n\t\n\t\t\n\nAn unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "Wired",
+      "title_original": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+      "title_zh": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+      "url": "https://www.wired.com/story/best-air-quality-monitors/",
+      "image_url": "https://media.wired.com/photos/6b23949ffffe84846b9d7ec8/master/pass/Do-You-Need-an-Air-Quality-Monitor-for-Your-Home-.jpg",
       "category": "其他",
-      "published_at": "2026-12-24T13:08:03+00:00"
+      "published_at": "2026-12-27T11:05:00+00:00"
     },
     {
-      "source": "The Verge",
-      "title_original": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "title_zh": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "summary": "\n\n\n\t\n\tWith a Disney Plus gift card, your giftee can stream the new season of Star Wars: Ahsoka when it premieres on January 20th. | Image: Lucasfilm\t\n\nThe window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. ",
-      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "Wired",
+      "title_original": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "title_zh": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+      "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+      "image_url": "https://media.wired.com/photos/6b1bd20f93557a1a801f99a4/master/pass/12082026_Subpoenas-Are-Cool-Now-GIF.gif",
       "category": "其他",
-      "published_at": "2026-12-24T13:00:00+00:00"
+      "published_at": "2026-12-27T11:00:00+00:00"
     },
     {
-      "source": "The Verge",
-      "title_original": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "title_zh": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "summary": "\n\n\n\t\n\t\t\n\nA Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras.\nIn addit",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "Wired",
+      "title_original": "Vibe Printing Is the Future of Manufacturing",
+      "title_zh": "Vibe Printing Is the Future of Manufacturing",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "image_url": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
       "category": "其他",
-      "published_at": "2026-12-24T12:34:55+00:00"
+      "published_at": "2026-12-27T11:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "Climate Change Is Coming for Your Cup of Coffee",
+      "title_zh": "Climate Change Is Coming for Your Cup of Coffee",
+      "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
+      "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+      "image_url": "https://media.wired.com/photos/6b11edb5d965307d5a4834d8/master/pass/cambio%20clim%C3%A1tico%201754479601.jpg",
+      "category": "其他",
+      "published_at": "2026-12-27T10:30:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "It’s Official. I’m a Widget Guy Now",
+      "title_zh": "It’s Official. I’m a Widget Guy Now",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "image_url": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+      "category": "其他",
+      "published_at": "2026-12-27T10:30:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title_original": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+      "title_zh": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+      "summary": "AT&amp;T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
+      "url": "https://www.wired.com/story/att-vs-verizon/",
+      "image_url": "https://media.wired.com/photos/6b2a065b2a46246f0c62f93f/master/pass/AT&T-vs.-Verizon--Comparing-Their-Offerings,-Strengths,-and-Weaknesses.jpg",
+      "category": "其他",
+      "published_at": "2026-12-27T10:00:00+00:00"
     },
     {
       "source": "Wired",
@@ -452,84 +462,84 @@
       "published_at": "2026-12-25T11:00:00+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-      "title_zh": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
-      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
-      "image_url": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
+      "source": "TechCrunch",
+      "title_original": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "title_zh": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-25T11:00:00+00:00"
+      "published_at": "2026-12-27T22:15:00+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Everything to Look for When Buying a New Laptop Right Now",
-      "title_zh": "Everything to Look for When Buying a New Laptop Right Now",
-      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
-      "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
-      "image_url": "https://media.wired.com/photos/6b25ceb154df3c21f8f5c573/master/pass/IMG_3982.JPG",
+      "source": "TechCrunch",
+      "title_original": "Tired of doomscrolling? Try these apps instead",
+      "title_zh": "Tired of doomscrolling? Try these apps instead",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-25T10:30:00+00:00"
+      "published_at": "2026-12-27T22:00:00+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "This Is What a Quantum Guitar Sounds Like",
-      "title_zh": "This Is What a Quantum Guitar Sounds Like",
-      "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
-      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
-      "image_url": "https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/master/pass/guitarra.jpg",
+      "source": "TechCrunch",
+      "title_original": "Elizabeth Holmes has a new legal team",
+      "title_zh": "Elizabeth Holmes has a new legal team",
+      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-25T10:00:00+00:00"
+      "published_at": "2026-12-27T20:46:37+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-      "title_zh": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-      "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
-      "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-      "image_url": "https://media.wired.com/photos/6a19b8c5ab5c174f58020ca3/master/pass/Best%20Prepaid%20Phone%20Plans%20052026%20closeup%20of%20hands%20using%20phone%20SOURCE%20Unsplash-Gilles%20Lambert.jpg",
+      "source": "TechCrunch",
+      "title_original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "title_zh": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-24T11:30:00+00:00"
+      "published_at": "2026-12-27T19:32:22+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-      "title_zh": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-      "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
-      "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-      "image_url": "https://media.wired.com/photos/6b2b1915edb0dafcbefd56af/master/pass/Review--EcoFlow-Titan-5000-Plus-Whole-Home-Battery-Storage.jpg",
+      "source": "TechCrunch",
+      "title_original": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "title_zh": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-24T11:02:00+00:00"
+      "published_at": "2026-12-27T17:18:49+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "title_zh": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "image_url": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
+      "source": "TechCrunch",
+      "title_original": "Asia-Pacific ends 2026 on high cyber alert",
+      "title_zh": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-24T11:00:00+00:00"
+      "published_at": "2026-12-27T17:00:00+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "title_zh": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "image_url": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
+      "source": "TechCrunch",
+      "title_original": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "title_zh": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-24T11:00:00+00:00"
+      "published_at": "2026-12-27T16:00:00+00:00"
     },
     {
-      "source": "Wired",
-      "title_original": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
-      "title_zh": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
-      "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
-      "url": "https://www.wired.com/review/klh-audio-model-four/",
-      "image_url": "https://media.wired.com/photos/6b237468b2bcb76748c43b63/master/pass/Review-KLH-Audio-Model-Four-Speakers-112026-top-art-SOURCE-KLH.jpg.jpg",
+      "source": "TechCrunch",
+      "title_original": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "title_zh": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-24T10:45:00+00:00"
+      "published_at": "2026-12-27T15:00:00+00:00"
     },
     {
       "source": "TechCrunch",
@@ -602,234 +612,304 @@
       "published_at": "2026-12-25T23:25:29+00:00"
     },
     {
-      "source": "TechCrunch",
-      "title_original": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "title_zh": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "Bloomberg",
+      "title_original": "Japan’s Education Minister Quits Over Fundraising Scandal",
+      "title_zh": "Japan’s Education Minister Quits Over Fundraising Scandal",
+      "summary": "Japan’s education minister resigned as Prime Minister Sanae Takaichi sought to deflect further fallout from a scandal over his fundraising parties, which had delayed her legislative agenda.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-24T22:32:42+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "title_zh": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-24T16:38:02+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Why tech made us feel insane this year",
-      "title_zh": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-24T16:01:28+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "title_zh": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-24T15:40:17+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Popular to-do app Things now works with ChatGPT and Claude",
-      "title_zh": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-24T15:00:00+00:00"
-    },
-    {
-      "source": "TechCrunch",
-      "title_original": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "title_zh": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "image_url": null,
-      "category": "其他",
-      "published_at": "2026-12-24T13:45:26+00:00"
+      "published_at": "2026-12-28T00:41:46+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
-      "title_zh": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
-      "summary": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+      "title_original": "Asian Stocks, Nasdaq Futures Drop on Chip Concerns: Markets Wrap",
+      "title_zh": "Asian Stocks, Nasdaq Futures Drop on Chip Concerns: Markets Wrap",
+      "summary": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Treasuries rose and crude oil declined.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-26T23:56:56+00:00"
+      "published_at": "2026-12-27T22:04:48+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Christmas Saturday Special",
-      "title_zh": "Christmas Saturday Special",
-      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Author & NPR Host Scott Detrow, Nobel Prize-winning Economist Paul Krugman, Swarovs",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+      "title_original": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+      "title_zh": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+      "summary": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-26T17:51:31+00:00"
+      "published_at": "2026-12-28T01:30:00+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
-      "title_zh": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
-      "summary": "More than a dozen US Air Force aerial-refueling tankers flew to Florida on Friday and Saturday, Miami Herald reports, citing open-source flight-tracking data.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+      "title_original": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+      "title_zh": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+      "summary": "Gold edged lower at the start of a holiday-shortened week as investors tracked renewed clashes in the Middle East.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-26T15:56:42+00:00"
+      "published_at": "2026-12-28T00:06:55+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "MLB Labor Dispute Threatens 2027 Baseball Season",
-      "title_zh": "MLB Labor Dispute Threatens 2027 Baseball Season",
-      "summary": "Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball’s lockout and dispute over a proposed salary cap could jeopardize the 2027 season while creating opportunities for women’s sports to attract new fans. Speaking with hosts ",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
+      "title_original": "Latest Oil Market News and Analysis for Dec. 28",
+      "title_zh": "Latest Oil Market News and Analysis for Dec. 28",
+      "summary": "Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-26T14:43:11+00:00"
+      "published_at": "2026-12-27T23:05:58+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
-      "title_zh": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
-      "summary": "Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on seaborne supplies from the country looms.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+      "title_original": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+      "title_zh": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+      "summary": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-26T13:49:43+00:00"
+      "published_at": "2026-12-27T23:27:04+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
-      "title_zh": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
-      "summary": "Petroecuador suspended operations at Ecuador’s largest oil refinery on Friday and activated emergency protocol as a result of flooding from El Niño, the company said in a statement on X.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+      "title_original": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+      "title_zh": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+      "summary": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the ruling coalition, with a push to bring forward national elections adding to the pressure.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-26T12:50:24+00:00"
+      "published_at": "2026-12-27T23:00:00+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
-      "title_zh": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
-      "summary": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+      "title_original": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+      "title_zh": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+      "summary": "Bangladesh ordered troops into the border district of Jashore amid mounting unrest as the party of ousted leader Sheikh Hasina said she will return from exile in India.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-26T08:46:02+00:00"
+      "published_at": "2026-12-27T22:59:02+00:00"
     },
     {
       "source": "Bloomberg",
-      "title_original": "China Plans Controls for Solar, Battery Output Capacity in 2027",
-      "title_zh": "China Plans Controls for Solar, Battery Output Capacity in 2027",
-      "summary": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+      "title_original": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+      "title_zh": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+      "summary": "The story of a tumultuous year in global markets, from record-breaking IPOs and the capitulation of longtime Treasury bulls to a soldier’s prediction-market windfall.",
+      "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
       "image_url": null,
       "category": "其他",
-      "published_at": "2026-12-26T04:13:19+00:00"
+      "published_at": "2026-12-27T21:00:27+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Japan Life Insurers Revamp Products in Battle for Savings",
+      "title_zh": "Japan Life Insurers Revamp Products in Battle for Savings",
+      "summary": "Japan’s life insurers are revamping their product offerings as rising interest rates and the growing popularity of tax-free investment accounts intensify competition for household savings.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-life-insurers-revamp-products-in-battle-for-savings",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-27T21:00:00+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
+      "title_zh": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
+      "summary": "The US Treasury market’s focus in the final days of the year will turn toward the minutes of the Federal Reserve’s latest policy meeting, as trading winds down in a holiday-shortened week.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-27T20:00:00+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Christmas Sunday Special",
+      "title_zh": "Christmas Sunday Special",
+      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip Delves Broughton and Banana Ball Championship League Owner Jes",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-27T16:44:22+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "ChatGPT’s Memory Feature Raises Privacy Concerns",
+      "title_zh": "ChatGPT’s Memory Feature Raises Privacy Concerns",
+      "summary": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christin",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-27T14:52:45+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Food and Dining Trends to Watch in 2027",
+      "title_zh": "Food and Dining Trends to Watch in 2027",
+      "summary": "Bloomberg Pursuits Food Editor Kate Krader joins Bloomberg This Weekend to discuss the food and dining trends expected to shape 2027, including growing demand for protein, fiber and wellness-focused products. Speaking with David Gura, Christina Ruffini and Lisa Mateo, Krader also explores the resurg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-27T13:59:22+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+      "title_zh": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+      "summary": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-27T08:19:36+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "Botswana Minister on De Beers and Diamond Outlook",
+      "title_zh": "Botswana Minister on De Beers and Diamond Outlook",
+      "summary": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market will never be the same,",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-27T05:00:32+00:00"
+    },
+    {
+      "source": "Bloomberg",
+      "title_original": "China’s Stock Market Group Calls for Coordinated Support: Report",
+      "title_zh": "China’s Stock Market Group Calls for Coordinated Support: Report",
+      "summary": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+      "image_url": null,
+      "category": "其他",
+      "published_at": "2026-12-27T04:15:02+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Global real house prices suffer longest losing streak since 2008",
-      "title_zh": "Global real house prices suffer longest losing streak since 2008",
-      "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
-      "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc4ab6c58-6c2a-44c6-8ca1-05f0bbfa1cec.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Trump says China export controls bill will become law without his signature",
+      "title_zh": "Trump says China export controls bill will become law without his signature",
+      "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+      "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0d41a4b1-8022-4d8d-9a24-16c241e54679.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-26T14:00:09+00:00"
+      "published_at": "2026-12-27T23:35:47+00:00"
     },
     {
       "source": "FT",
-      "title_original": "The wild year in the world’s hottest stock market",
-      "title_zh": "The wild year in the world’s hottest stock market",
-      "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
-      "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9c500fe0-0235-47ba-9793-ebe78b1144fe.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "US builds up military presence near Cuba as speculation of strike mounts",
+      "title_zh": "US builds up military presence near Cuba as speculation of strike mounts",
+      "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+      "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F23a90dba-5878-4aef-b7ed-da316823d343.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-26T02:00:09+00:00"
+      "published_at": "2026-12-27T22:38:57+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Stop checking your phone and embrace Twixtmas",
-      "title_zh": "Stop checking your phone and embrace Twixtmas",
-      "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
-      "url": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F205d3f69-4ced-48b2-9b14-9b8276ab9d14.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Can a bit more discipline liberate me in 2027?",
+      "title_zh": "Can a bit more discipline liberate me in 2027?",
+      "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free",
+      "url": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F7d057084-6e72-40a8-9660-121efa0bb960.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-26T05:00:20+00:00"
+      "published_at": "2026-12-27T05:00:20+00:00"
     },
     {
       "source": "FT",
-      "title_original": "German winemakers go teetotal as drinkers shy away from alcohol",
-      "title_zh": "German winemakers go teetotal as drinkers shy away from alcohol",
-      "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
-      "url": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2c77b516-7133-4f13-a4fb-a82104f1b9f8.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "AI debt insurance cost surges to record level",
+      "title_zh": "AI debt insurance cost surges to record level",
+      "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F369fbde0-ea6e-4131-8f8c-479a4f8c865f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-26T05:00:20+00:00"
+      "published_at": "2026-12-27T17:00:00+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Russia launches missile strikes on Ukraine as ceasefire ends",
-      "title_zh": "Russia launches missile strikes on Ukraine as ceasefire ends",
-      "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
-      "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe379c5cb-5491-4005-8411-9b714c8b4bc7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Wall Street’s value stocks beat growth by widest margin in decades",
+      "title_zh": "Wall Street’s value stocks beat growth by widest margin in decades",
+      "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F895fe3a4-8b67-45b8-9fd2-dc1d59850072.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-26T13:23:33+00:00"
+      "published_at": "2026-12-27T05:00:20+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Amazon falls further behind Starlink in satellite internet race",
-      "title_zh": "Amazon falls further behind Starlink in satellite internet race",
-      "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
-      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4f201f80-eb2f-41d8-a42a-338ca152fa6b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+      "title_zh": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+      "summary": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+      "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa33ec82c-e1d6-49ed-a9d5-a793999b43f3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-26T05:00:10+00:00"
+      "published_at": "2026-12-27T19:00:00+00:00"
     },
     {
       "source": "FT",
-      "title_original": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
-      "title_zh": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
-      "summary": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
-      "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fce50715b-6b9e-4120-8b04-213fc46b3213.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+      "title_zh": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+      "summary": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
+      "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F444e98a1-d8d1-47a3-a4b3-6809f4f6c0dc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-26T05:00:20+00:00"
+      "published_at": "2026-12-27T05:00:11+00:00"
     },
     {
       "source": "FT",
-      "title_original": "China on course for $300bn tax record after crackdown on wealthy",
-      "title_zh": "China on course for $300bn tax record after crackdown on wealthy",
-      "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
-      "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F34d2e9ed-1632-4b01-943a-9076308513bf.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "title_original": "HSBC cracks down on property loans in Hong Kong",
+      "title_zh": "HSBC cracks down on property loans in Hong Kong",
+      "summary": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
+      "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0a263ab3-20f0-430c-ab92-cc63875036a7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "category": "其他",
-      "published_at": "2026-12-26T05:00:20+00:00"
+      "published_at": "2026-12-28T01:31:51+00:00"
     },
     {
-      "source": "FT",
-      "title_original": "Luxury yachts prove no safe harbour from cyber attack",
-      "title_zh": "Luxury yachts prove no safe harbour from cyber attack",
-      "summary": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
-      "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9ccaef0c-c885-4851-af15-8da8da26f0bc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "source": "Electrek",
+      "title_original": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
+      "title_zh": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
+      "summary": "As the all-electric BMW M3 inches its way towards production, the testing – and teasing! – schedules remain as intense as ever. In its latest video, BMW’s M division pits a preproduction prototype of its sporty new EV against a M4 GT4 EVO. \n\n\n\n more…",
+      "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/electric_BMW.png?w=1600",
       "category": "其他",
-      "published_at": "2026-12-26T05:00:10+00:00"
+      "published_at": "2026-12-27T21:53:35+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+      "title_zh": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+      "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn.\n\n\n\n more…",
+      "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/utah-solar-2.jpg?quality=82&#038;strip=all&#038;w=1408",
+      "category": "其他",
+      "published_at": "2026-12-27T18:47:10+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+      "title_zh": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+      "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments.\n\n\n\n m",
+      "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/byd_t_MAIN.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "category": "其他",
+      "published_at": "2026-12-27T16:36:40+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+      "title_zh": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+      "summary": "While many American trucking fleets continue to wait for someone else to start delivering its semi trucks at scale, 4 Gen Logistics is gettin’ the goods with the deployment of twenty new Volvo VNR Electric semi trucks at Port of Long Beach.\n\n\n\n more…",
+      "url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/gen4_20-trucks_MAIN.jpg?quality=82&#038;strip=all&#038;w=1500",
+      "category": "其他",
+      "published_at": "2026-12-27T15:11:22+00:00"
+    },
+    {
+      "source": "Electrek",
+      "title_original": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+      "title_zh": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+      "summary": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, Siemens’ new Vectron X Dual Mode locomotives are a huge efficiency win, allowing operators move cargo from electrified mainlines on to industr",
+      "url": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
+      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/siemens_vectron.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "category": "其他",
+      "published_at": "2026-12-27T14:19:55+00:00"
     },
     {
       "source": "Electrek",
@@ -850,66 +930,6 @@
       "image_url": "https://electrek.co/wp-content/uploads/sites/3/2022/05/wheel-e-podcast.jpg?quality=82&#038;strip=all&#038;w=1600",
       "category": "其他",
       "published_at": "2026-12-25T13:58:51+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
-      "title_zh": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
-      "summary": "If your parents have ever called to tell you the power’s out and then promptly gotten off the phone to save their battery, then they gave you a pretty good clue about what to give them for Christmas.\n\n\n\n more…",
-      "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/CTC1.jpg?quality=82&#038;strip=all&#038;w=1500",
-      "category": "其他",
-      "published_at": "2026-12-24T23:00:00+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "One of the US’s largest solar farms just added 2 million panels",
-      "title_zh": "One of the US’s largest solar farms just added 2 million panels",
-      "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW).\n\n\n\n more…",
-      "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Mammoth-Solar_5-1.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "category": "其他",
-      "published_at": "2026-12-24T22:31:06+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
-      "title_zh": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
-      "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside.\n\n\n\n more…",
-      "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/02/Hyundai-IONIQ-1-EV-back.jpeg?quality=82&#038;strip=all&#038;w=1400",
-      "category": "其他",
-      "published_at": "2026-12-24T18:40:01+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
-      "title_zh": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
-      "summary": "Toyota’s quirky, egg-shaped minivan could be getting a second life, and this time, it might be going electric.\n\n\n\n more…",
-      "url": "https://electrek.co/2026/12/24/toyotas-egg-shaped-minivan-could-return-as-an-ev/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-electric-minivan-Previa.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "category": "其他",
-      "published_at": "2026-12-24T16:06:01+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "Juiced Scrambler Mini review: This is THE e-bike I’d actually recommend for your teenager",
-      "title_zh": "Juiced Scrambler Mini review: This is THE e-bike I’d actually recommend for your teenager",
-      "summary": "There are a lot of e-bikes out there that teenagers would love to get their hands on. The problem is that many of those are also e-bikes that parents would probably rather their teenagers not get their hands on. The Juiced Scrambler Mini feels like it was designed to bridge that gap.\n\n\n\nThis e-bike ",
-      "url": "https://electrek.co/2026/12/24/juiced-scrambler-mini-review-this-is-the-e-bike-id-actually-recommend-for-your-teenager/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/juiced-scrambler-mini-header.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "category": "其他",
-      "published_at": "2026-12-24T15:24:48+00:00"
-    },
-    {
-      "source": "Electrek",
-      "title_original": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
-      "title_zh": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
-      "summary": "Nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for. Despite what a deep dive into my past lives might tell you, though, I am not a GT-R purist. I",
-      "url": "https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/electric_Z_car.png?w=1408",
-      "category": "其他",
-      "published_at": "2026-12-24T14:46:54+00:00"
     }
   ]
 }
